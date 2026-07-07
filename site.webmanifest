@@ -1,0 +1,14 @@
+{
+  "name": "Quinta do Vau",
+  "short_name": "Quinta do Vau",
+  "description": "Alojamento local em Mértola, com a melhor vista sobre o castelo e o rio Guadiana.",
+  "lang": "pt-PT",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF7EF",
+  "theme_color": "#2A211A",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

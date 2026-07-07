@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Quinta do Vau">
+  <rect width="64" height="64" rx="12" fill="#2A211A"/>
+  <g fill="none" stroke="#C77E2E" stroke-width="3.4" stroke-linecap="round">
+    <path d="M13 52V27c0-8 5.4-13 12-13s12 5 12 13v25"/>
+    <path d="M27 52V31c0-6.4 4.6-10.5 11-10.5S49 24.6 49 31v21"/>
+  </g>
+</svg>

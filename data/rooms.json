@@ -1,0 +1,132 @@
+{
+  "rooms": [
+    {
+      "name": { "pt": "Duplo Deluxe · Vista Castelo & Rio", "en": "Deluxe Double · Castle & River View" },
+      "badge": { "pt": "A nossa vista", "en": "Our finest view" },
+      "size": "12 m²",
+      "image": "media/room-castelo-rio.webp",
+      "desc": {
+        "pt": "Uma cama de casal, ar condicionado e casa de banho privativa — e, do outro lado da janela, o castelo de Mértola sobre o casario branco e o Guadiana. O quarto que resume porque se vem à Quinta do Vau.",
+        "en": "A double bed, air conditioning and a private bathroom — and, on the far side of the window, Mértola castle above the white town and the Guadiana. The room that captures why guests come to Quinta do Vau."
+      },
+      "chips": [
+        { "pt": "Cama de casal", "en": "Double bed" },
+        { "pt": "Vista castelo & rio", "en": "Castle & river view" },
+        { "pt": "Ar condicionado", "en": "Air conditioning" },
+        { "pt": "Casa de banho privativa", "en": "Private bathroom" }
+      ]
+    },
+    {
+      "name": { "pt": "Duplo Deluxe com Varanda", "en": "Deluxe Double with Balcony" },
+      "badge": { "pt": "Varanda privativa", "en": "Private balcony" },
+      "size": "",
+      "image": "media/room-varanda.jpg",
+      "desc": {
+        "pt": "Cama de casal king-size e uma varanda só sua, virada para o jardim, a piscina e o rio. O sítio certo para o primeiro café da manhã e para o último copo da noite.",
+        "en": "A king-size double bed and a balcony of your own, facing the garden, the pool and the river. The right place for the first coffee of the morning and the last glass of the night."
+      },
+      "chips": [
+        { "pt": "Cama king-size", "en": "King-size bed" },
+        { "pt": "Varanda privativa", "en": "Private balcony" },
+        { "pt": "Vista jardim & rio", "en": "Garden & river view" },
+        { "pt": "Ar condicionado", "en": "Air conditioning" }
+      ]
+    },
+    {
+      "name": { "pt": "Duplo Deluxe com Banheira", "en": "Deluxe Double with Bathtub" },
+      "badge": { "pt": "Banheira", "en": "Soaking tub" },
+      "size": "22 m²",
+      "image": "media/room-banheira.jpg",
+      "desc": {
+        "pt": "O nosso quarto mais amplo: 22 m², cama king-size e uma banheira para um fim de tarde sem pressa. Vista para a piscina, o castelo, o jardim e o rio.",
+        "en": "Our most spacious room: 22 m², a king-size bed and a bathtub for an unhurried end to the day. Views over the pool, the castle, the garden and the river."
+      },
+      "chips": [
+        { "pt": "22 m²", "en": "22 m²" },
+        { "pt": "Banheira", "en": "Bathtub" },
+        { "pt": "Cama king-size", "en": "King-size bed" },
+        { "pt": "Vista panorâmica", "en": "Panoramic view" }
+      ]
+    },
+    {
+      "name": { "pt": "Duplo Vista Montanha", "en": "Double · Mountain View" },
+      "badge": { "pt": "22 m²", "en": "22 m²" },
+      "size": "22 m²",
+      "image": "media/room-montanha.jpg",
+      "desc": {
+        "pt": "Vinte e dois metros quadrados de sossego, com cama king-size e vista para o jardim, a serra e o Guadiana. Luz farta e o silêncio do Alentejo.",
+        "en": "Twenty-two square metres of calm, with a king-size bed and views of the garden, the hills and the Guadiana. Generous light and the silence of the Alentejo."
+      },
+      "chips": [
+        { "pt": "22 m²", "en": "22 m²" },
+        { "pt": "Cama king-size", "en": "King-size bed" },
+        { "pt": "Vista serra & rio", "en": "Mountain & river view" },
+        { "pt": "Ar condicionado", "en": "Air conditioning" }
+      ]
+    },
+    {
+      "name": { "pt": "Triplo com Vista Cidade", "en": "Triple · City View" },
+      "badge": { "pt": "Até 4 hóspedes", "en": "Sleeps up to 4" },
+      "size": "16 m²",
+      "image": "media/room-triplo.webp",
+      "desc": {
+        "pt": "Cama de casal e cama individual em 16 m², com ar condicionado e casa de banho privativa, virado para o casario e o castelo de Mértola. Ideal para famílias ou amigos.",
+        "en": "A double and a single bed in 16 m², with air conditioning and a private bathroom, facing the town and the castle of Mértola. Ideal for families or friends."
+      },
+      "chips": [
+        { "pt": "16 m²", "en": "16 m²" },
+        { "pt": "Casal + individual", "en": "Double + single" },
+        { "pt": "Vista cidade & castelo", "en": "City & castle view" },
+        { "pt": "Casa de banho privativa", "en": "Private bathroom" }
+      ]
+    },
+    {
+      "name": { "pt": "Quarto Twin", "en": "Twin Room" },
+      "badge": { "pt": "Varanda", "en": "Balcony" },
+      "size": "15 m²",
+      "image": "media/room-twin.jpg",
+      "desc": {
+        "pt": "Duas camas individuais, ar condicionado e uma varanda com vista sobre o rio, a piscina e a serra. Confortável e cheio de luz.",
+        "en": "Two single beds, air conditioning and a balcony overlooking the river, the pool and the hills. Comfortable and full of light."
+      },
+      "chips": [
+        { "pt": "2 camas individuais", "en": "2 single beds" },
+        { "pt": "Varanda", "en": "Balcony" },
+        { "pt": "Vista rio & piscina", "en": "River & pool view" },
+        { "pt": "Ar condicionado", "en": "Air conditioning" }
+      ]
+    },
+    {
+      "name": { "pt": "Quarto Duplo", "en": "Double Room" },
+      "badge": { "pt": "", "en": "" },
+      "size": "",
+      "image": "media/room-duplo.webp",
+      "desc": {
+        "pt": "O essencial, bem feito: cama de casal, ar condicionado e casa de banho privativa, com acesso à piscina e à vista que é de todos os hóspedes da casa.",
+        "en": "The essentials, done well: a double bed, air conditioning and a private bathroom, with access to the pool and to the view that belongs to every guest of the house."
+      },
+      "chips": [
+        { "pt": "Cama de casal", "en": "Double bed" },
+        { "pt": "Ar condicionado", "en": "Air conditioning" },
+        { "pt": "Casa de banho privativa", "en": "Private bathroom" },
+        { "pt": "Acesso à piscina", "en": "Pool access" }
+      ]
+    },
+    {
+      "name": { "pt": "Apartamento T1", "en": "One-Bedroom Apartment" },
+      "badge": { "pt": "Sala & cozinha", "en": "Living room & kitchen" },
+      "size": "",
+      "image": "media/room-apartamento.jpg",
+      "desc": {
+        "pt": "Um quarto triplo, uma sala de estar espaçosa e uma cozinha moderna — a escolha certa para estadias mais longas ou para quem quer a sua própria casa com vista sobre o jardim, a serra e o rio.",
+        "en": "A triple bedroom, a spacious living room and a modern kitchen — the right choice for longer stays or for those who want a home of their own, with views over the garden, the hills and the river."
+      },
+      "chips": [
+        { "pt": "Sala de estar", "en": "Living room" },
+        { "pt": "Cozinha equipada", "en": "Equipped kitchen" },
+        { "pt": "Até 3 hóspedes", "en": "Sleeps up to 3" },
+        { "pt": "Ideal para estadias longas", "en": "Great for longer stays" }
+      ]
+    }
+  ]
+}

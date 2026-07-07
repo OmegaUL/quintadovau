@@ -1,0 +1,7 @@
+Contact: mailto:projectomegaul@gmail.com
+Expires: 2027-06-30T23:59:59Z
+Preferred-Languages: pt, en, de
+Canonical: https://quintadovau.pt/.well-known/security.txt
+
+# Build-phase contact only. Before go-live, replace the address above with the
+# hotel's own security/admin email so vulnerability reports reach the operator.

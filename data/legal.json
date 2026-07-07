@@ -1,0 +1,96 @@
+{
+  "impressum": {
+    "heading": { "pt": "Aviso Legal", "en": "Legal Notice" },
+    "intro": {
+      "pt": "Informações ao abrigo da legislação portuguesa e da União Europeia (Diretiva 2000/31/CE sobre comércio eletrónico; Decreto-Lei n.º 7/2004). A entidade abaixo indicada é a operadora e responsável pelo conteúdo deste sítio.",
+      "en": "Information under Portuguese and European Union law (e-Commerce Directive 2000/31/EC; Decree-Law No. 7/2004). The entity named below is the operator of, and responsible for the content of, this website."
+    },
+    "operatorName": { "pt": "Quinta do Vau — Alojamento Local", "en": "Quinta do Vau — Local Lodging (Alojamento Local)" },
+    "legalEntity": { "pt": "[TODO: denominação/entidade legal completa e forma jurídica]", "en": "[TODO: full legal/company name and legal form]" },
+    "representedBy": { "pt": "[TODO: nome do(a) proprietário(a)/representante legal]", "en": "[TODO: name of the owner / legal representative]" },
+    "addressLine": { "pt": "Quinta do Vau, Além Rio", "en": "Quinta do Vau, Além Rio" },
+    "postalCity": { "pt": "7750-301 Mértola, Beja", "en": "7750-301 Mértola, Beja" },
+    "country": { "pt": "Portugal", "en": "Portugal" },
+    "phone": "+351 965 645 540",
+    "email": "quintadovau2014@hotmail.com",
+    "vatId": { "pt": "[TODO: NIF / número de contribuinte]", "en": "[TODO: NIF / VAT number]" },
+    "registerInfo": { "pt": "[TODO: registo comercial, se aplicável]", "en": "[TODO: commercial register, if applicable]" },
+    "tourismRegNo": { "pt": "Registo RNET n.º 5031/RNET (Turismo de Portugal)", "en": "RNET register no. 5031/RNET (Turismo de Portugal)" },
+    "responsibleForContent": { "pt": "[TODO: nome do responsável pelo conteúdo]", "en": "[TODO: name of the person responsible for content]" },
+    "disputeResolution": {
+      "pt": "Resolução alternativa de litígios de consumo (Lei n.º 144/2015): em caso de litígio, o consumidor pode recorrer à entidade de RAL competente. Para a região, o Centro de Arbitragem de Conflitos de Consumo (CIMAAL / Algarve) ou o centro competente para o distrito de Beja. A plataforma europeia de RLL da Comissão Europeia cessou funções a 20 de julho de 2025.",
+      "en": "Alternative consumer dispute resolution (Law No. 144/2015): in the event of a dispute, consumers may turn to the competent ADR body. For this region, the Consumer Conflict Arbitration Centre (CIMAAL / Algarve) or the centre competent for the Beja district. The European Commission's ODR platform ceased operation on 20 July 2025."
+    },
+    "disclaimer": {
+      "pt": "Apesar do cuidado na verificação, não assumimos responsabilidade pelo conteúdo de sítios externos ligados a partir desta página — a responsabilidade é dos respetivos operadores. Os textos, imagens e a estrutura deste sítio estão protegidos por direitos de autor; todas as fotografias são propriedade da Quinta do Vau.",
+      "en": "Despite careful checking, we accept no liability for the content of external sites linked from this page — responsibility lies with their respective operators. The texts, images and layout of this website are protected by copyright; all photographs are the property of Quinta do Vau."
+    }
+  },
+  "privacy": {
+    "heading": { "pt": "Política de Privacidade", "en": "Privacy Policy" },
+    "intro": {
+      "pt": "Este sítio foi construído para respeitar a sua privacidade: sem rastreio, sem cookies publicitários e sem serviços de terceiros carregados sem a sua ação. Tratamos os seus dados nos termos do RGPD (Regulamento (UE) 2016/679) e da Lei n.º 58/2019.",
+      "en": "This website is built to respect your privacy: no tracking, no advertising cookies and no third-party services loaded without your action. We process your data under the GDPR (Regulation (EU) 2016/679) and Portuguese Law No. 58/2019."
+    },
+    "controllerLabel": { "pt": "1. Responsável pelo tratamento", "en": "1. Data controller" },
+    "controllerText": {
+      "pt": "O responsável pelo tratamento é a operadora indicada no Aviso Legal: Quinta do Vau, Além Rio, 7750-301 Mértola, Beja, Portugal. Email: quintadovau2014@hotmail.com · Telefone: +351 965 645 540.",
+      "en": "The controller is the operator named in the Legal Notice: Quinta do Vau, Além Rio, 7750-301 Mértola, Beja, Portugal. Email: quintadovau2014@hotmail.com · Phone: +351 965 645 540."
+    },
+    "formLabel": { "pt": "2. Formulário de pedido de reserva", "en": "2. Booking-enquiry form" },
+    "formText": {
+      "pt": "Tratamos os dados que introduz no formulário (nome, email, telefone opcional, datas, número de hóspedes, quarto e mensagem) para responder ao seu pedido de reserva. Base jurídica: art. 6.º, n.º 1, al. b) do RGPD (diligências pré-contratuais) e art. 6.º, n.º 1, al. a) (consentimento, para a mensagem livre). O fornecimento é voluntário; sem os dados essenciais não conseguimos responder ao pedido.",
+      "en": "We process the data you enter in the form (name, email, optional phone, dates, number of guests, room and message) in order to answer your booking enquiry. Legal basis: Art. 6(1)(b) GDPR (pre-contractual steps) and Art. 6(1)(a) (consent, for the free-text message). Provision is voluntary; without the essential data we cannot respond to your enquiry."
+    },
+    "processorLabel": { "pt": "3. Processador do formulário (Web3Forms)", "en": "3. Form processor (Web3Forms)" },
+    "processorText": {
+      "pt": "O envio do formulário é assegurado pelo Web3Forms (Statichunt LLC, EUA), que transmite a sua mensagem por HTTPS para o nosso email e não a armazena de forma permanente.",
+      "en": "Form delivery is handled by Web3Forms (Statichunt LLC, USA), which transmits your message over HTTPS to our inbox and does not store it permanently."
+    },
+    "hostingLabel": { "pt": "4. Alojamento (Cloudflare)", "en": "4. Hosting (Cloudflare)" },
+    "hostingText": {
+      "pt": "O sítio é alojado na rede global da Cloudflare (Cloudflare, Inc., EUA). Por razões técnicas e de segurança, são tratados dados de acesso (incl. endereço IP) em registos de servidor. Base jurídica: art. 6.º, n.º 1, al. f) do RGPD (interesse legítimo na operação segura do sítio).",
+      "en": "The site is hosted on Cloudflare's global network (Cloudflare, Inc., USA). For technical and security reasons, access data (incl. IP address) is processed in server logs. Legal basis: Art. 6(1)(f) GDPR (legitimate interest in operating the site securely)."
+    },
+    "transferLabel": { "pt": "5. Transferência internacional de dados (EUA)", "en": "5. International data transfer (USA)" },
+    "transferText": {
+      "pt": "Os dados do formulário e dos registos podem ser tratados nos EUA. Quando o fornecedor está certificado ao abrigo do EU-US Data Privacy Framework, a transferência assenta nessa decisão de adequação (10 de julho de 2023); caso contrário, nas Cláusulas Contratuais-Tipo da UE (art. 46.º do RGPD). Os dados são minimizados.",
+      "en": "Form and log data may be processed in the USA. Where the provider is certified under the EU-US Data Privacy Framework, the transfer relies on that adequacy decision (10 July 2023); otherwise on the EU Standard Contractual Clauses (Art. 46 GDPR). Data is minimised."
+    },
+    "fontsLabel": { "pt": "6. Tipos de letra", "en": "6. Fonts" },
+    "fontsText": {
+      "pt": "Todos os tipos de letra são alojados localmente — nenhum dado é enviado para a Google ou para outro fornecedor externo.",
+      "en": "All fonts are hosted locally — no data is sent to Google or any external font provider."
+    },
+    "mapLabel": { "pt": "7. Mapa (OpenStreetMap)", "en": "7. Map (OpenStreetMap)" },
+    "mapText": {
+      "pt": "O mapa só é carregado depois de clicar em «Mostrar mapa» (consentimento, art. 6.º, n.º 1, al. a) do RGPD). Até lá, nenhum dado é pedido ao OpenStreetMap; ao carregar, o seu IP é transmitido à OpenStreetMap Foundation (Reino Unido).",
+      "en": "The map loads only after you click \"Show map\" (consent, Art. 6(1)(a) GDPR). Until then, no data is requested from OpenStreetMap; on loading, your IP is transmitted to the OpenStreetMap Foundation (United Kingdom)."
+    },
+    "cookiesLabel": { "pt": "8. Cookies e rastreio", "en": "8. Cookies & tracking" },
+    "cookiesText": {
+      "pt": "Sem cookies de publicidade ou de análise e sem rastreio. Guardamos localmente apenas o idioma escolhido — escrito só quando clica no seletor de idioma — e uma curta pausa anti-abuso do formulário, ambos estritamente necessários. Por isso, não é exigido qualquer banner de cookies.",
+      "en": "No advertising or analytics cookies and no tracking. We store locally only your chosen language — written only when you click the language switcher — and a short anti-abuse cooldown for the form, both strictly necessary. No cookie banner is therefore required."
+    },
+    "securityLabel": { "pt": "9. Segurança dos dados", "en": "9. Data security" },
+    "securityText": {
+      "pt": "Utilizamos HTTPS/TLS, HSTS, cabeçalhos de segurança (CSP e outros), uma arquitetura estática sem base de dados, implementação protegida por autenticação de dois fatores e proteção anti-abuso/limitação de tráfego (art. 32.º do RGPD).",
+      "en": "We use HTTPS/TLS, HSTS, security headers (CSP and others), a static architecture with no database, deployment protected by two-factor authentication and anti-abuse/rate-limiting protection (Art. 32 GDPR)."
+    },
+    "rightsLabel": { "pt": "10. Os seus direitos", "en": "10. Your rights" },
+    "rightsText": {
+      "pt": "Tem direito de acesso, retificação, apagamento, limitação, portabilidade e oposição, e de retirar o consentimento a qualquer momento (art. 7.º, n.º 3 do RGPD). Tem ainda o direito de apresentar reclamação junto da autoridade de controlo: em Portugal, a CNPD — Comissão Nacional de Proteção de Dados (www.cnpd.pt).",
+      "en": "You have the right of access, rectification, erasure, restriction, portability and objection, and to withdraw consent at any time (Art. 7(3) GDPR). You also have the right to lodge a complaint with the supervisory authority: in Portugal, the CNPD — National Data Protection Commission (www.cnpd.pt)."
+    },
+    "retentionLabel": { "pt": "11. Conservação dos dados", "en": "11. Data retention" },
+    "retentionText": {
+      "pt": "Os dados do pedido são conservados apenas o tempo necessário para o tratar e para cumprir obrigações legais aplicáveis; os registos de servidor são mantidos por um curto período.",
+      "en": "Enquiry data is kept only as long as necessary to handle it and to meet applicable legal obligations; server logs are kept for a short period."
+    },
+    "contactLabel": { "pt": "12. Contacto para privacidade", "en": "12. Privacy contact" },
+    "contactText": {
+      "pt": "Para qualquer pedido relativo aos seus dados, contacte quintadovau2014@hotmail.com.",
+      "en": "For any request concerning your data, contact quintadovau2014@hotmail.com."
+    }
+  }
+}

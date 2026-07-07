@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers static-assets deploy config — committed so `npx wrangler deploy`
+  // runs non-interactively and cleanly (no auto-generated config, no setup prompts, no warnings).
+  "name": "quintadovau",
+  "compatibility_date": "2026-07-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "preview_urls": false
+}

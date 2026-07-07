@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": {
+      "pt": "Quinta do Vau · Alojamento com vista sobre Mértola, Alentejo",
+      "en": "Quinta do Vau · A guesthouse with the finest view over Mértola, Alentejo"
+    },
+    "description": {
+      "pt": "Alojamento local em Mértola, debruçado sobre o rio Guadiana e o castelo. Piscina, quartos com ar condicionado e a melhor vista panorâmica sobre a vila histórica.",
+      "en": "A riverside guesthouse in Mértola, overlooking the Guadiana and the castle. Pool, air-conditioned rooms and the finest panoramic view over the historic town."
+    }
+  },
+  "hero": {
+    "eyebrow": { "pt": "Mértola · Alentejo · Portugal", "en": "Mértola · Alentejo · Portugal" },
+    "titleMain": { "pt": "A melhor vista", "en": "The finest view" },
+    "titleAccent": { "pt": "sobre Mértola", "en": "over Mértola" },
+    "subtitle": {
+      "pt": "Uma casa de campo debruçada sobre o rio Guadiana, de frente para o castelo e o casario branco da vila mais bonita do Baixo Alentejo.",
+      "en": "A country house perched above the Guadiana river, facing the castle and the white town of the loveliest village in the Baixo Alentejo."
+    },
+    "ctaPrimary": { "pt": "Pedir reserva", "en": "Request a stay" },
+    "ctaSecondary": { "pt": "Ver os quartos", "en": "See the rooms" },
+    "image": "media/hero-panorama.jpg",
+    "trustScore": "8,9",
+    "trustRating": { "pt": "Fabuloso · Booking.com", "en": "Fabulous · Booking.com" },
+    "trustReviews": { "pt": "1.539 avaliações verificadas", "en": "1,539 verified reviews" }
+  },
+  "story": {
+    "eyebrow": { "pt": "A Quinta", "en": "The Quinta" },
+    "heading": {
+      "pt": "Além rio, onde o Alentejo olha para a sua vila",
+      "en": "Across the river, where the Alentejo looks upon its town"
+    },
+    "p1": {
+      "pt": "A Quinta do Vau fica em Além Rio, na margem do Guadiana, num ponto em que toda a Mértola histórica se abre em frente: o castelo, a igreja, o casario branco a descer até à água. É uma casa de acolhimento familiar, decorada com simplicidade e bom gosto, feita para se ficar a olhar.",
+      "en": "Quinta do Vau sits in Além Rio, on the bank of the Guadiana, at the one spot where the whole of historic Mértola opens up in front of you: the castle, the church, the white houses tumbling down to the water. It is a family-run house, simply and tastefully furnished, made for lingering and looking."
+    },
+    "p2": {
+      "pt": "Os dias passam devagar. Começam com o pequeno-almoço servido à mesa, com a vila em fundo; seguem entre a piscina, a sala com lareira e os passeios pelo Parque Natural do Vale do Guadiana. Ao entardecer, a luz do Alentejo pousa no castelo — e percebe-se porque se volta sempre.",
+      "en": "Days move slowly here. They begin with breakfast served at the table, the town behind you; they drift between the pool, the fireside lounge and walks through the Guadiana Valley Nature Park. As evening falls, the Alentejo light settles on the castle — and you understand why guests keep coming back."
+    },
+    "pullquote": {
+      "pt": "Contemple a melhor vista sobre Mértola.",
+      "en": "Contemplate the finest view over Mértola."
+    },
+    "cta": { "pt": "Descobrir os quartos", "en": "Discover the rooms" },
+    "imageMain": "media/gallery-1.jpg",
+    "imageSub": "media/gallery-17.jpg",
+    "stat1value": "8", "stat1label": { "pt": "Quartos & apartamento", "en": "Rooms & apartment" },
+    "stat2value": "8,9", "stat2label": { "pt": "Nota dos hóspedes", "en": "Guest rating" },
+    "stat3value": { "pt": "1x", "en": "1x" }, "stat3label": { "pt": "Piscina com vista", "en": "Pool with a view" },
+    "stat4value": "122 km", "stat4label": { "pt": "Do Aeroporto de Faro", "en": "From Faro Airport" }
+  },
+  "roomsSection": {
+    "eyebrow": { "pt": "Ficar", "en": "Stay" },
+    "heading": { "pt": "Oito formas de acordar com esta vista", "en": "Eight ways to wake up to this view" },
+    "intro": {
+      "pt": "Oito quartos e um apartamento, todos com ar condicionado e casa de banho privativa. Quase todos olham para o rio, a serra ou o castelo — escolha o seu ângulo.",
+      "en": "Eight rooms and an apartment, each with air conditioning and a private bathroom. Almost all of them face the river, the hills or the castle — choose your angle."
+    },
+    "ratesFrom": { "pt": "Consulte a disponibilidade e os preços por pedido", "en": "Check availability and rates on request" },
+    "priceNote": {
+      "pt": "Todos os quartos incluem Wi-Fi, estacionamento e acesso à piscina. Preço final e disponibilidade confirmados por pedido — sem oferta vinculativa.",
+      "en": "Every room includes Wi-Fi, parking and pool access. Final price and availability are confirmed on enquiry — no binding offer."
+    }
+  },
+  "facilitiesSection": {
+    "eyebrow": { "pt": "A casa", "en": "The house" },
+    "heading": { "pt": "O que a casa oferece", "en": "What the house offers" },
+    "lede": {
+      "pt": "O essencial para ficar sem pressa: piscina, sombra, uma sala com lareira e o pequeno-almoço servido de frente para a vila.",
+      "en": "The essentials for an unhurried stay: a pool, shade, a fireside lounge and breakfast served facing the town."
+    }
+  },
+  "breakfast": {
+    "eyebrow": { "pt": "À mesa", "en": "At the table" },
+    "heading": { "pt": "O pequeno-almoço, com o castelo em frente", "en": "Breakfast, with the castle in front of you" },
+    "lede": {
+      "pt": "Servido à mesa, sem pressa: fruta fresca, pão, queijo e presunto da região, ovos, iogurte e sumo. O melhor lugar da casa à melhor hora do dia.",
+      "en": "Served at the table, unhurried: fresh fruit, bread, regional cheese and ham, eggs, yoghurt and juice. The best seat in the house at the best hour of the day."
+    },
+    "pullquote": {
+      "pt": "A vista é o primeiro prato.",
+      "en": "The view is the first course."
+    },
+    "note1title": { "pt": "Fresco e regional", "en": "Fresh and regional" },
+    "note1text": { "pt": "Produtos frescos e sabores do Alentejo, servidos à mesa todas as manhãs.", "en": "Fresh produce and Alentejo flavours, served at the table every morning." },
+    "note2title": { "pt": "Ao ar livre", "en": "Outdoors" },
+    "note2text": { "pt": "Quando o tempo convida, o pequeno-almoço é no terraço, virado para Mértola.", "en": "When the weather invites it, breakfast is on the terrace, facing Mértola." },
+    "note3title": { "pt": "A qualquer ritmo", "en": "At any pace" },
+    "note3text": { "pt": "Sem filas nem buffet apinhado — apenas uma mesa, a sua, com tempo.", "en": "No queues, no crowded buffet — just a table, yours, with time to spare." },
+    "image1": "media/breakfast-view.jpg",
+    "image2": "media/gallery-8.jpg",
+    "image3": "media/gallery-19.jpg"
+  },
+  "poolview": {
+    "eyebrow": { "pt": "Ao ar livre", "en": "Outside" },
+    "heading": { "pt": "A piscina, o vale e o silêncio", "en": "The pool, the valley and the silence" },
+    "text": {
+      "pt": "A piscina exterior debruça-se sobre o vale do Guadiana. De um lado, a água; do outro, Mértola a subir para o castelo. É onde as tardes se esticam e o calor do Alentejo se torna um prazer.",
+      "en": "The outdoor pool leans out over the Guadiana valley. On one side, the water; on the other, Mértola climbing to its castle. It is where afternoons stretch out and the Alentejo heat becomes a pleasure."
+    },
+    "image": "media/pool.jpg"
+  },
+  "explore": {
+    "eyebrow": { "pt": "Ao redor", "en": "Around you" },
+    "heading": { "pt": "Mértola e o Vale do Guadiana", "en": "Mértola and the Guadiana Valley" },
+    "lede": {
+      "pt": "Uma das vilas mais antigas e bonitas de Portugal, num dos parques naturais mais selvagens do país.",
+      "en": "One of the oldest and most beautiful towns in Portugal, in one of the country's wildest nature parks."
+    },
+    "b1eyebrow": { "pt": "Do outro lado do rio", "en": "Across the river" },
+    "b1heading": { "pt": "A vila-museu e o castelo", "en": "The museum-town and its castle" },
+    "b1text": {
+      "pt": "Mértola é uma vila-museu: castelo medieval, igreja que já foi mesquita, ruínas romanas e um casario branco que desce até ao Guadiana. Atravessa-se o rio e percorre-se séculos a pé.",
+      "en": "Mértola is a museum-town: a medieval castle, a church that was once a mosque, Roman ruins and white houses that fall to the Guadiana. Cross the river and walk through centuries."
+    },
+    "b1image": "media/view-guadiana.jpg",
+    "b2eyebrow": { "pt": "Rio e natureza", "en": "River and nature" },
+    "b2heading": { "pt": "Parque Natural do Vale do Guadiana", "en": "Guadiana Valley Nature Park" },
+    "b2text": {
+      "pt": "Caminhadas, observação de aves, canoagem e pesca ao longo do Guadiana, e a cascata do Pulo do Lobo a norte. À noite, um dos céus mais escuros da Europa — Mértola faz parte da reserva Dark Sky Alqueva.",
+      "en": "Hiking, birdwatching, canoeing and fishing along the Guadiana, and the Pulo do Lobo waterfall to the north. At night, one of the darkest skies in Europe — Mértola lies within the Dark Sky Alqueva reserve."
+    },
+    "b2image": "media/gallery-11.jpg",
+    "b3eyebrow": { "pt": "Memória", "en": "Memory" },
+    "b3heading": { "pt": "Mina de São Domingos", "en": "São Domingos Mine" },
+    "b3text": {
+      "pt": "A cerca de 20 minutos, a antiga mina de cobre e a sua aldeia contam a história industrial do Alentejo — hoje com praia fluvial para os dias de calor.",
+      "en": "About twenty minutes away, the old copper mine and its village tell the industrial history of the Alentejo — today with a river beach for hot days."
+    },
+    "b3image": "media/gallery-25.jpg"
+  },
+  "gallerySection": {
+    "eyebrow": { "pt": "A casa em imagens", "en": "The house in pictures" },
+    "heading": { "pt": "Galeria", "en": "Gallery" },
+    "lede": {
+      "pt": "Quartos, terraços e a vista que muda a cada hora do dia.",
+      "en": "Rooms, terraces and the view that changes with every hour of the day."
+    },
+    "img1": "media/gallery-17.jpg",
+    "img1alt": { "pt": "A casa ao anoitecer, com a varanda em arco cor de ocre iluminada.", "en": "The house at dusk, its ochre archway lit against the blue hour." },
+    "img2": "media/gallery-9.jpg",
+    "img2alt": { "pt": "Vista aérea da Quinta do Vau entre os olivais e a piscina.", "en": "Aerial view of Quinta do Vau among the olive groves and the pool." },
+    "img3": "media/room-banheira.jpg",
+    "img3alt": { "pt": "Quarto com banheira junto à janela e vista para o rio Guadiana.", "en": "Room with a bathtub by the window overlooking the Guadiana river." },
+    "img4": "media/gallery-2.jpg",
+    "img4alt": { "pt": "Pormenor dos espaços da Quinta do Vau.", "en": "Detail of the spaces at Quinta do Vau." },
+    "img5": "media/gallery-22.jpg",
+    "img5alt": { "pt": "Interior luminoso da casa.", "en": "A light-filled interior of the house." },
+    "img6": "media/gallery-10.jpg",
+    "img6alt": { "pt": "Espaços comuns da Quinta do Vau.", "en": "Communal spaces at Quinta do Vau." },
+    "img7": "media/gallery-23.jpg",
+    "img7alt": { "pt": "Pormenor da propriedade com a vista ao fundo.", "en": "A corner of the property with the view beyond." },
+    "img8": "media/gallery-16.jpg",
+    "img8alt": { "pt": "A luz do Alentejo sobre a casa.", "en": "The Alentejo light over the house." }
+  },
+  "location": {
+    "eyebrow": { "pt": "Onde estamos", "en": "Find us" },
+    "heading": { "pt": "Além Rio, Mértola", "en": "Além Rio, Mértola" },
+    "intro": {
+      "pt": "Na margem do Guadiana, em frente à vila histórica de Mértola. Estacionamento gratuito à porta; a 122 km do Aeroporto de Faro.",
+      "en": "On the bank of the Guadiana, facing the historic town of Mértola. Free parking at the door; 122 km from Faro Airport."
+    },
+    "addressLabel": { "pt": "Morada", "en": "Address" },
+    "addressLine": { "pt": "Quinta do Vau, Além Rio", "en": "Quinta do Vau, Além Rio" },
+    "addressCity": { "pt": "7750-301 Mértola, Beja, Portugal", "en": "7750-301 Mértola, Beja, Portugal" },
+    "phoneLabel": { "pt": "Telefone", "en": "Phone" },
+    "emailLabel": { "pt": "Email", "en": "Email" },
+    "distances": [
+      { "place": { "pt": "Centro histórico de Mértola & castelo", "en": "Mértola historic centre & castle" }, "dist": { "pt": "do outro lado do rio", "en": "just across the river" } },
+      { "place": { "pt": "Praia Fluvial da Mina de São Domingos", "en": "São Domingos Mine river beach" }, "dist": { "pt": "aprox. 20 km", "en": "approx. 20 km" } },
+      { "place": { "pt": "Cascata do Pulo do Lobo", "en": "Pulo do Lobo waterfall" }, "dist": { "pt": "aprox. 20 km", "en": "approx. 20 km" } },
+      { "place": { "pt": "Beja", "en": "Beja" }, "dist": { "pt": "aprox. 50 km", "en": "approx. 50 km" } },
+      { "place": { "pt": "Aeroporto de Faro (FAO)", "en": "Faro Airport (FAO)" }, "dist": { "pt": "122 km", "en": "122 km" } }
+    ]
+  },
+  "contact": {
+    "phone": "+351 965 645 540",
+    "email": "quintadovau2014@hotmail.com",
+    "lat": "37.633115",
+    "lon": "-7.664629",
+    "bookingAside": {
+      "eyebrow": { "pt": "Reservas", "en": "Reservations" },
+      "heading": { "pt": "Peça a sua estadia", "en": "Request your stay" },
+      "text": {
+        "pt": "Envie-nos as datas e o quarto que prefere. Respondemos com disponibilidade e preço final — sem compromisso.",
+        "en": "Send us your dates and the room you prefer. We'll reply with availability and a final price — with no obligation."
+      },
+      "benefit1": { "pt": "Resposta em 24 horas", "en": "A reply within 24 hours" },
+      "benefit2": { "pt": "Sem pagamento nesta fase", "en": "No payment at this step" },
+      "benefit3": { "pt": "Trato direto com a casa", "en": "You deal directly with the house" }
+    }
+  },
+  "faq": [
+    {
+      "q": { "pt": "A que horas são o check-in e o check-out?", "en": "What are the check-in and check-out times?" },
+      "a": { "pt": "O check-in é a partir das 15h00 e o check-out até às 11h00. Se chegar mais cedo ou sair mais tarde, fale connosco — tentamos ajudar sempre que possível.", "en": "Check-in is from 3:00 pm and check-out is by 11:00 am. If you arrive earlier or leave later, just let us know — we help whenever we can." }
+    },
+    {
+      "q": { "pt": "O pequeno-almoço está incluído?", "en": "Is breakfast included?" },
+      "a": { "pt": "Consoante a tarifa escolhida. O pequeno-almoço é servido à mesa, com fruta fresca, pão, queijo, presunto, ovos e sumo, e com a vista sobre Mértola. Confirme ao pedir a reserva.", "en": "Depending on the rate you choose. Breakfast is served at the table — fresh fruit, bread, cheese, ham, eggs and juice — with the view over Mértola. Confirm it when you request your stay." }
+    },
+    {
+      "q": { "pt": "Há estacionamento?", "en": "Is there parking?" },
+      "a": { "pt": "Sim, estacionamento privado e gratuito junto à casa.", "en": "Yes — free private parking right by the house." }
+    },
+    {
+      "q": { "pt": "Aceitam animais de estimação?", "en": "Do you accept pets?" },
+      "a": { "pt": "Fale connosco antes de reservar e faremos os possíveis para acomodar o seu animal.", "en": "Please talk to us before booking and we'll do our best to accommodate your pet." }
+    },
+    {
+      "q": { "pt": "Como chego à Quinta do Vau?", "en": "How do I get to Quinta do Vau?" },
+      "a": { "pt": "Ficamos em Além Rio, na margem do Guadiana em frente a Mértola, a 122 km do Aeroporto de Faro (cerca de 1h30 de carro). Enviamos indicações detalhadas com a confirmação da reserva.", "en": "We're in Além Rio, on the bank of the Guadiana facing Mértola, 122 km from Faro Airport (about 1h30 by car). We send detailed directions with your booking confirmation." }
+    },
+    {
+      "q": { "pt": "Há Wi-Fi e ar condicionado?", "en": "Is there Wi-Fi and air conditioning?" },
+      "a": { "pt": "Sim. Wi-Fi gratuito em toda a propriedade e ar condicionado em todos os quartos.", "en": "Yes. Free Wi-Fi throughout the property and air conditioning in every room." }
+    },
+    {
+      "q": { "pt": "Como funciona o pagamento?", "en": "How does payment work?" },
+      "a": { "pt": "Este site serve apenas para pedidos de reserva — não recolhe pagamentos nem dados de cartão. Combinamos consigo a forma de pagamento depois de confirmarmos a disponibilidade.", "en": "This website is only for booking requests — it takes no payment and no card details. We arrange the method of payment with you once availability is confirmed." }
+    }
+  ],
+  "forms": {
+    "web3formsKey": "YOUR_WEB3FORMS_ACCESS_KEY"
+  },
+  "footer": {
+    "tagline": {
+      "pt": "Alojamento local em Mértola, de frente para o castelo e o rio Guadiana.",
+      "en": "A guesthouse in Mértola, facing the castle and the Guadiana river."
+    },
+    "license": { "pt": "Licença n.º 5031/RNET", "en": "Licence no. 5031/RNET" }
+  }
+}

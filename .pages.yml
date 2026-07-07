@@ -1,0 +1,277 @@
+media: { input: media, output: "/media" }
+
+content:
+  # ─────────────────────────── ROOMS ───────────────────────────
+  - name: rooms
+    label: Quartos (Rooms)
+    type: file
+    path: data/rooms.json
+    fields:
+      - name: rooms
+        label: Rooms
+        type: object
+        list: true
+        fields:
+          - { name: name,  label: Room name, type: object, fields: [ { name: pt, label: Português, type: string }, { name: en, label: English, type: string } ] }
+          - { name: badge, label: Badge (optional), type: object, fields: [ { name: pt, label: Português, type: string }, { name: en, label: English, type: string } ] }
+          - { name: size,  label: Size (e.g. 22 m² — optional), type: string }
+          - { name: image, label: Photo, type: image }
+          - { name: desc,  label: Description, type: object, fields: [ { name: pt, label: Português, type: text }, { name: en, label: English, type: text } ] }
+          - name: chips
+            label: Feature chips
+            type: object
+            list: true
+            fields:
+              - { name: pt, label: Português, type: string }
+              - { name: en, label: English, type: string }
+
+  # ──────────────────────── FACILITIES ─────────────────────────
+  - name: facilities
+    label: Comodidades (Facilities)
+    type: file
+    path: data/facilities.json
+    fields:
+      - name: facilities
+        label: Facilities
+        type: object
+        list: true
+        fields:
+          - { name: icon,  label: Icon, type: select, options: { values: [pool, view, wifi, ac, fireplace, parking, breakfast, bath, heart] } }
+          - { name: title, label: Title, type: object, fields: [ { name: pt, label: Português, type: string }, { name: en, label: English, type: string } ] }
+          - { name: desc,  label: Description, type: object, fields: [ { name: pt, label: Português, type: text }, { name: en, label: English, type: text } ] }
+
+  # ─────────────────── WEBSITE TEXTS & IMAGES ───────────────────
+  - name: content
+    label: Textos, Imagens & Contactos
+    type: file
+    path: data/content.json
+    fields:
+      - name: hero
+        label: Hero (topo)
+        type: object
+        fields:
+          - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: titleMain, label: Title (main), type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: titleAccent, label: Title (accent), type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: subtitle, label: Subtitle, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: ctaPrimary, label: Button 1, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: ctaSecondary, label: Button 2, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: image, label: Hero image, type: image }
+          - { name: trustScore, label: Rating score (e.g. 8,9), type: string }
+          - { name: trustRating, label: Rating label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: trustReviews, label: Reviews count text, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+      - name: story
+        label: A Quinta (Story)
+        type: object
+        fields:
+          - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: p1, label: Paragraph 1, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: p2, label: Paragraph 2, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: pullquote, label: Pull quote, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: cta, label: Button, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: imageMain, label: Image (main), type: image }
+          - { name: imageSub, label: Image (small / arch), type: image }
+          - { name: stat1value, label: Stat 1 value, type: string }
+          - { name: stat1label, label: Stat 1 label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: stat2value, label: Stat 2 value, type: string }
+          - { name: stat2label, label: Stat 2 label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: stat3value, label: Stat 3 value, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: stat3label, label: Stat 3 label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: stat4value, label: Stat 4 value, type: string }
+          - { name: stat4label, label: Stat 4 label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+      - name: roomsSection
+        label: Secção Quartos (header)
+        type: object
+        fields:
+          - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: intro, label: Intro, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: ratesFrom, label: Rates line, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: priceNote, label: Price note (VAT / indicative), type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+      - name: facilitiesSection
+        label: Secção Comodidades (header)
+        type: object
+        fields:
+          - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: lede, label: Lede, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+      - name: breakfast
+        label: Pequeno-almoço (Breakfast)
+        type: object
+        fields:
+          - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: lede, label: Lede, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: pullquote, label: Pull quote, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: note1title, label: Note 1 title, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: note1text, label: Note 1 text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: note2title, label: Note 2 title, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: note2text, label: Note 2 text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: note3title, label: Note 3 title, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: note3text, label: Note 3 text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: image1, label: Image (tall), type: image }
+          - { name: image2, label: Image 2, type: image }
+          - { name: image3, label: Image 3, type: image }
+      - name: poolview
+        label: Piscina & Vista (showcase)
+        type: object
+        fields:
+          - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: text, label: Text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: image, label: Background image, type: image }
+      - name: explore
+        label: Explorar Mértola (Explore)
+        type: object
+        fields:
+          - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: lede, label: Lede, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: b1eyebrow, label: Band 1 eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: b1heading, label: Band 1 heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: b1text, label: Band 1 text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: b1image, label: Band 1 image, type: image }
+          - { name: b2eyebrow, label: Band 2 eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: b2heading, label: Band 2 heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: b2text, label: Band 2 text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: b2image, label: Band 2 image, type: image }
+          - { name: b3eyebrow, label: Band 3 eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: b3heading, label: Band 3 heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: b3text, label: Band 3 text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: b3image, label: Band 3 image, type: image }
+      - name: gallerySection
+        label: Galeria (Gallery)
+        type: object
+        fields:
+          - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: lede, label: Lede, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: img1, label: Photo 1, type: image }
+          - { name: img1alt, label: Photo 1 alt, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: img2, label: Photo 2, type: image }
+          - { name: img2alt, label: Photo 2 alt, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: img3, label: Photo 3, type: image }
+          - { name: img3alt, label: Photo 3 alt, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: img4, label: Photo 4, type: image }
+          - { name: img4alt, label: Photo 4 alt, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: img5, label: Photo 5, type: image }
+          - { name: img5alt, label: Photo 5 alt, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: img6, label: Photo 6, type: image }
+          - { name: img6alt, label: Photo 6 alt, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: img7, label: Photo 7, type: image }
+          - { name: img7alt, label: Photo 7 alt, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: img8, label: Photo 8, type: image }
+          - { name: img8alt, label: Photo 8 alt, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+      - name: location
+        label: Localização (Location)
+        type: object
+        fields:
+          - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: intro, label: Intro, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: addressLabel, label: Address label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: addressLine, label: Address line, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: addressCity, label: Postal / city, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: phoneLabel, label: Phone label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: emailLabel, label: Email label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - name: distances
+            label: Distances
+            type: object
+            list: true
+            fields:
+              - { name: place, label: Place, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+              - { name: dist,  label: Distance, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+      - name: contact
+        label: Contactos (Contact)
+        type: object
+        fields:
+          - { name: phone, label: Phone, type: string }
+          - { name: email, label: Email, type: string }
+          - { name: lat, label: Latitude, type: string }
+          - { name: lon, label: Longitude, type: string }
+          - name: bookingAside
+            label: Booking aside
+            type: object
+            fields:
+              - { name: eyebrow, label: Eyebrow, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+              - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+              - { name: text, label: Text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+              - { name: benefit1, label: Benefit 1, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+              - { name: benefit2, label: Benefit 2, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+              - { name: benefit3, label: Benefit 3, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+      - name: faq
+        label: FAQ
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Question, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: a, label: Answer, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+      - name: forms
+        label: Formulário (settings)
+        type: object
+        fields:
+          - { name: web3formsKey, label: Web3Forms access key, type: string, description: "Get a free key at web3forms.com and paste it here." }
+      - name: footer
+        label: Rodapé (Footer)
+        type: object
+        fields:
+          - { name: tagline, label: Tagline, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: license, label: Licence line, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+
+  # ─────────────────────── LEGAL PAGES ─────────────────────────
+  - name: legal
+    label: Páginas Legais (Legal)
+    type: file
+    path: data/legal.json
+    fields:
+      - name: impressum
+        label: Aviso Legal (Legal Notice)
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: intro, label: Intro, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: operatorName, label: Operator name, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ], description: "The operator = the hotel (never the agency)." }
+          - { name: legalEntity, label: Legal entity, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: representedBy, label: Represented by, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: addressLine, label: Address line, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: postalCity, label: Postal / city, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: country, label: Country, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: phone, label: Phone, type: string }
+          - { name: email, label: Email, type: string }
+          - { name: vatId, label: NIF / VAT, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: registerInfo, label: Register info, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: tourismRegNo, label: Tourism register, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: responsibleForContent, label: Responsible for content, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: disputeResolution, label: Dispute resolution, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: disclaimer, label: Liability & copyright, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+      - name: privacy
+        label: Política de Privacidade (Privacy)
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: intro, label: Intro, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: controllerLabel, label: 1 Controller — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: controllerText, label: 1 Controller — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: formLabel, label: 2 Form — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: formText, label: 2 Form — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: processorLabel, label: 3 Processor — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: processorText, label: 3 Processor — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: hostingLabel, label: 4 Hosting — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: hostingText, label: 4 Hosting — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: transferLabel, label: 5 Transfer — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: transferText, label: 5 Transfer — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: fontsLabel, label: 6 Fonts — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: fontsText, label: 6 Fonts — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: mapLabel, label: 7 Map — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: mapText, label: 7 Map — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: cookiesLabel, label: 8 Cookies — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: cookiesText, label: 8 Cookies — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: securityLabel, label: 9 Security — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: securityText, label: 9 Security — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: rightsLabel, label: 10 Rights — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: rightsText, label: 10 Rights — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: retentionLabel, label: 11 Retention — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: retentionText, label: 11 Retention — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }
+          - { name: contactLabel, label: 12 Contact — label, type: object, fields: [ { name: pt, type: string }, { name: en, type: string } ] }
+          - { name: contactText, label: 12 Contact — text, type: object, fields: [ { name: pt, type: text }, { name: en, type: text } ] }

@@ -1,0 +1,36 @@
+# ── Project Omega — keep internal & handover files OUT of the Public repo ──
+# The repo is Public and is what Cloudflare deploys. Push ONLY what the live site needs.
+# Everything below stays LOCAL on our machine (never committed, never deployed).
+
+# Internal team docs (German playbook = our hosting/domain/security/business notes)
+TEAM-PLAYBOOK.md
+
+# Client handover docs (their private tutorial — not part of the website)
+CLIENT-WORKSHEET.html
+CLIENT-WORKSHEET.md
+
+# Self-audit / conformance reports (internal QA, not for the live site)
+LEGAL-AUDIT.md
+CHECKLIST-REPORT.md
+
+# Backups created while iterating
+index.original-backup.html
+*.bak
+*.orig
+
+# Scratch / research notes (anything we keep locally per project)
+NOTES.md
+/_local/
+/_research/
+
+# Cloudflare Wrangler local build artefacts (created by a local `wrangler deploy`; never commit)
+.wrangler/
+node_modules/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,2177 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Quinta do Vau · Alojamento com vista sobre Mértola, Alentejo</title>
+<meta name="description" content="Alojamento local em Mértola, debruçado sobre o rio Guadiana e o castelo. Piscina, quartos com ar condicionado e a melhor vista panorâmica sobre a vila histórica." />
+<meta name="theme-color" content="#2A211A" />
+<link rel="canonical" href="https://quintadovau.pt/" />
+<link rel="alternate" hreflang="pt" href="https://quintadovau.pt/?lang=pt" />
+<link rel="alternate" hreflang="en" href="https://quintadovau.pt/?lang=en" />
+<link rel="alternate" hreflang="x-default" href="https://quintadovau.pt/" />
+
+<!-- Open Graph / Twitter (local image, no external calls) -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Quinta do Vau · A melhor vista sobre Mértola" />
+<meta property="og:description" content="Uma casa de campo debruçada sobre o rio Guadiana, de frente para o castelo de Mértola. Piscina, quartos com vista e o sossego do Alentejo." />
+<meta property="og:image" content="media/hero-panorama.jpg" />
+<meta property="og:locale" content="pt_PT" />
+<meta property="og:locale:alternate" content="en_GB" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Quinta do Vau · A melhor vista sobre Mértola" />
+<meta name="twitter:description" content="Alojamento com vista panorâmica sobre Mértola e o rio Guadiana, no Baixo Alentejo." />
+<meta name="twitter:image" content="media/hero-panorama.jpg" />
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
+
+<!-- JSON-LD Hotel schema (no starRating — the property holds no current official classification).
+     aggregateRating reflects the genuine Booking.com overall score/count. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Quinta do Vau",
+  "description": "Alojamento local em Mértola, debruçado sobre o rio Guadiana e o castelo, com piscina e vista panorâmica sobre a vila histórica.",
+  "url": "https://quintadovau.pt/",
+  "telephone": "+351965645540",
+  "email": "quintadovau2014@hotmail.com",
+  "image": "https://quintadovau.pt/media/hero-panorama.jpg",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Quinta do Vau, Além Rio",
+    "postalCode": "7750-301",
+    "addressLocality": "Mértola",
+    "addressRegion": "Beja",
+    "addressCountry": "PT"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 37.633115, "longitude": -7.664629 },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Outdoor pool", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Air conditioning", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Free parking", "value": true }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "8.9",
+    "bestRating": "10",
+    "worstRating": "1",
+    "reviewCount": "1539"
+  }
+}
+</script>
+
+<style>
+/* ============================================================
+   SELF-HOSTED FONTS (PHASE 3 — no Google CDN)
+   Marcellus (display, carved-stone classical) + Jost (geometric body)
+   ============================================================ */
+@font-face{font-family:'Marcellus';font-style:normal;font-weight:400;font-display:swap;
+  src:url('fonts/marcellus-latin.woff2') format('woff2');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Marcellus';font-style:normal;font-weight:400;font-display:swap;
+  src:url('fonts/marcellus-latinext.woff2') format('woff2');
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:'Jost';font-style:normal;font-weight:300 700;font-display:swap;
+  src:url('fonts/jost-latin.woff2') format('woff2');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Jost';font-style:normal;font-weight:300 700;font-display:swap;
+  src:url('fonts/jost-latinext.woff2') format('woff2');
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+
+/* ============================================================
+   DESIGN TOKENS — Warm Alentejo Earth (sampled from the real ochre logo #D88000)
+   ============================================================ */
+:root{
+  --ink:#2A211A;          /* warm near-black — body text */
+  --ink-soft:#5A4A3A;     /* muted brown — secondary text (AA on cream) */
+  --cream:#FBF7EF;        /* page background — limewash */
+  --sand:#F1E7D5;         /* alternate section background */
+  --sand-deep:#E7D9C0;    /* card / border warm */
+  --ochre:#C77E2E;        /* brand accent (large display / UI) */
+  --ochre-deep:#A8641F;   /* deeper accent */
+  --terra:#B4532A;        /* terracotta — primary CTA */
+  --terra-deep:#98421F;
+  --olive:#6B6337;        /* olive — secondary accent (AA on cream) */
+  --olive-deep:#524B29;
+  --line:rgba(42,33,26,.14);
+  --line-soft:rgba(42,33,26,.08);
+  --white:#FFFFFF;
+  --shadow-sm:0 2px 10px rgba(42,33,26,.06);
+  --shadow-md:0 18px 45px -22px rgba(42,33,26,.42);
+  --shadow-lg:0 40px 90px -40px rgba(42,33,26,.55);
+  --maxw:1240px;
+  --gut:clamp(20px,5vw,64px);
+  --arch:46% 46% 8px 8px / 30% 30% 8px 8px; /* the signature archway (doorway) radius */
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --serif:'Marcellus',Georgia,'Times New Roman',serif;
+  --sans:'Jost',system-ui,'Segoe UI',sans-serif;
+}
+
+/* ============================================================ RESET ============================================================ */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  font-family:var(--sans);background:var(--cream);color:var(--ink);
+  font-size:17px;line-height:1.7;font-weight:400;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+body.menu-open,body.legal-open{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+::selection{background:var(--ochre);color:#fff}
+
+/* focus visibility (a11y) */
+:focus-visible{outline:3px solid var(--ochre-deep);outline-offset:3px;border-radius:2px}
+:focus:not(:focus-visible){outline:none}
+
+.skip{position:absolute;left:-999px;top:8px;z-index:2000;background:var(--ink);color:#fff;
+  padding:12px 20px;border-radius:6px;font-weight:600;letter-spacing:.02em}
+.skip:focus{left:12px}
+
+/* ============================================================ TYPE ============================================================ */
+.h-xl,.h-lg,.h-md,h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.06;
+  letter-spacing:.005em;color:var(--ink)}
+.h-xl{font-size:clamp(2.9rem,8vw,6.4rem)}
+.h-lg{font-size:clamp(2.1rem,4.6vw,3.7rem);line-height:1.08}
+.h-md{font-size:clamp(1.5rem,2.6vw,2.15rem);line-height:1.14}
+.serif-it{font-family:var(--serif);font-style:italic}
+.lede{font-size:clamp(1.05rem,1.7vw,1.28rem);line-height:1.66;color:var(--ink-soft);max-width:62ch}
+
+.eyebrow{display:inline-flex;align-items:center;gap:.7em;font-family:var(--sans);
+  font-size:.76rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--ochre-deep)}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--ochre);display:inline-block;flex:none}
+.eyebrow.centered{justify-content:center}
+.eyebrow.light{color:#e9c99a}
+.eyebrow.light::before{background:#e9c99a}
+.eyebrow .num{font-family:var(--serif);font-size:1rem;letter-spacing:0;color:var(--ochre)}
+
+/* ============================================================ LAYOUT ============================================================ */
+main{display:block}
+section{position:relative}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--gut)}
+.band{padding-block:clamp(72px,11vw,132px)}
+.band.sand{background:var(--sand)}
+.band.ink{background:var(--ink);color:#f3e9db}
+.band.ink .h-lg,.band.ink h2,.band.ink h3{color:#fbf3e7}
+.section-head{max-width:74ch}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head h2{margin:20px 0 18px}
+
+/* reveal-on-scroll */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.reveal.is-visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.04s}.reveal.d2{transition-delay:.1s}.reveal.d3{transition-delay:.16s}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ============================================================ BUTTONS ============================================================ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+  font-family:var(--sans);font-weight:600;font-size:.92rem;letter-spacing:.04em;
+  padding:15px 30px;border-radius:2px;min-height:52px;cursor:pointer;
+  transition:transform .25s var(--ease),background .25s var(--ease),color .25s var(--ease),box-shadow .25s var(--ease);
+  text-transform:uppercase}
+.btn-primary{background:var(--terra);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--terra-deep);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff;transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn-outline:hover{background:var(--ink);color:var(--cream);transform:translateY(-2px)}
+.link-arrow{display:inline-flex;align-items:center;gap:.5em;font-weight:600;font-size:.86rem;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--terra)}
+.link-arrow svg{width:20px;height:20px;transition:transform .3s var(--ease)}
+.link-arrow:hover svg{transform:translateX(6px)}
+
+/* ============================================================ NAV ============================================================ */
+#nav{position:fixed;top:0;left:0;right:0;z-index:900;transition:background .4s var(--ease),box-shadow .4s var(--ease),padding .4s var(--ease);
+  padding:22px 0}
+#nav .navbar{display:flex;align-items:center;justify-content:space-between;gap:20px}
+#nav.scrolled{background:rgba(251,247,239,.94);backdrop-filter:saturate(1.4) blur(8px);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);box-shadow:0 1px 0 var(--line-soft);padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;flex:none}
+.brand__mark{width:38px;height:38px;flex:none;color:#fff;transition:color .4s var(--ease)}
+#nav.scrolled .brand__mark{color:var(--ochre-deep)}
+.brand__name{font-family:var(--serif);font-size:1.28rem;letter-spacing:.06em;color:#fff;
+  line-height:1;transition:color .4s var(--ease);white-space:nowrap}
+.brand__name small{display:block;font-family:var(--sans);font-size:.56rem;letter-spacing:.36em;
+  text-transform:uppercase;margin-top:4px;opacity:.85;font-weight:500}
+#nav.scrolled .brand__name{color:var(--ink)}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{font-size:.82rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;
+  color:rgba(255,255,255,.92);position:relative;padding:4px 0;transition:color .3s}
+.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:1.5px;
+  background:var(--ochre);transition:right .3s var(--ease)}
+.nav-links a:hover::after,.nav-links a.active::after{right:0}
+#nav.scrolled .nav-links a{color:var(--ink-soft)}
+#nav.scrolled .nav-links a:hover,#nav.scrolled .nav-links a.active{color:var(--ink)}
+.nav-right{display:flex;align-items:center;gap:16px}
+.lang{display:inline-flex;border:1px solid rgba(255,255,255,.45);border-radius:2px;overflow:hidden}
+#nav.scrolled .lang{border-color:var(--line)}
+.lang-btn{padding:7px 11px;font-size:.72rem;font-weight:600;letter-spacing:.08em;color:rgba(255,255,255,.8);
+  text-transform:uppercase;transition:background .25s,color .25s;min-height:34px}
+#nav.scrolled .lang-btn{color:var(--ink-soft)}
+.lang-btn[aria-pressed="true"]{background:var(--ochre);color:#fff}
+#nav.scrolled .lang-btn[aria-pressed="true"]{background:var(--ochre-deep);color:#fff}
+.nav-cta{display:inline-flex}
+.nav-cta .btn{padding:11px 22px;min-height:44px;font-size:.8rem}
+#nav:not(.scrolled) .nav-cta .btn-primary{background:#fff;color:var(--ink)}
+#nav:not(.scrolled) .nav-cta .btn-primary:hover{background:var(--ochre);color:#fff}
+
+.nav-toggle{display:none;width:46px;height:46px;flex-direction:column;justify-content:center;
+  align-items:center;gap:5px}
+.nav-toggle span{width:24px;height:2px;background:#fff;transition:transform .3s var(--ease),opacity .3s}
+#nav.scrolled .nav-toggle span{background:var(--ink)}
+body.menu-open .nav-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.menu-open .nav-toggle span:nth-child(2){opacity:0}
+body.menu-open .nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.nav-mobile{position:fixed;inset:0 0 0 auto;width:min(86vw,380px);background:var(--ink);
+  z-index:899;transform:translateX(100%);transition:transform .5s var(--ease);
+  display:flex;flex-direction:column;justify-content:center;gap:6px;padding:40px 44px;
+  box-shadow:var(--shadow-lg)}
+body.menu-open .nav-mobile{transform:none}
+.nav-mobile a{font-family:var(--serif);font-size:1.6rem;color:#f3e9db;padding:11px 0;
+  border-bottom:1px solid rgba(255,255,255,.09);transition:color .3s,padding-left .3s}
+.nav-mobile a:hover{color:var(--ochre);padding-left:8px}
+
+/* ============================================================ HERO ============================================================ */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero__bg{position:absolute;inset:-8% 0 0 0;z-index:-2;will-change:transform}
+.hero__bg img{width:100%;height:112%;object-fit:cover;object-position:center 42%}
+.hero__scrim{position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(180deg,rgba(28,20,13,.58) 0%,rgba(28,20,13,.18) 24%,rgba(28,20,13,.34) 52%,rgba(22,15,9,.90) 100%),
+    linear-gradient(72deg,rgba(22,15,9,.62) 0%,rgba(22,15,9,.20) 42%,rgba(22,15,9,0) 68%)}
+.hero__inner{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--gut) clamp(48px,8vh,96px);color:#fff}
+.hero__eyebrow{color:#f0d6ac}
+.hero__eyebrow::before{background:#f0d6ac}
+.hero h1{color:#fff;margin:22px 0 20px;max-width:16ch;text-shadow:0 1px 2px rgba(15,10,5,.4),0 4px 44px rgba(15,10,5,.55)}
+.hero h1 em{font-style:italic;color:#f4cf9b;display:block}
+.hero__sub{font-size:clamp(1.05rem,1.8vw,1.34rem);max-width:52ch;color:#fff;
+  line-height:1.6;font-weight:400;text-shadow:0 1px 2px rgba(15,10,5,.45),0 2px 24px rgba(15,10,5,.55)}
+.hero__cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero__trust{display:flex;align-items:center;gap:16px;margin-top:38px;flex-wrap:wrap;
+  padding-top:26px;border-top:1px solid rgba(255,255,255,.22)}
+.hero__score{display:inline-flex;align-items:baseline;gap:7px}
+.hero__score b{font-family:var(--serif);font-size:1.9rem;color:#fff;line-height:1}
+.hero__stars{color:#f0c064;letter-spacing:2px;font-size:.9rem}
+.hero__trust .sep{width:1px;height:30px;background:rgba(255,255,255,.28)}
+.hero__trust span{font-size:.92rem;color:rgba(255,255,255,.9)}
+.hero__trust b.rate{font-weight:600;color:#fff}
+
+/* ============================================================ STORY ============================================================ */
+.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,88px);align-items:center}
+.story-copy .dropcap::first-letter{font-family:var(--serif);font-size:3.6em;float:left;line-height:.74;
+  margin:.06em .12em 0 0;color:var(--terra)}
+.story-copy p{margin-bottom:22px;color:var(--ink-soft);max-width:56ch}
+.pullquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,2.5vw,2rem);
+  line-height:1.32;color:var(--ink);margin:30px 0;padding-left:26px;border-left:2px solid var(--ochre)}
+.story-figs{position:relative}
+.story-figs .fig-main{border-radius:6px;overflow:hidden;box-shadow:var(--shadow-md)}
+.story-figs .fig-main img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.story-figs .fig-sub{position:absolute;right:-6%;bottom:-10%;width:52%;
+  border-radius:var(--arch);overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid var(--cream)}
+.story-figs .fig-sub img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.story-figs .arch-badge{position:absolute;left:-5%;top:-6%;width:78px;height:78px;color:var(--ochre);opacity:.9}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:clamp(48px,7vw,80px);
+  padding-top:44px;border-top:1px solid var(--line)}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(2rem,3.4vw,2.9rem);color:var(--terra);line-height:1}
+.stat span{display:block;margin-top:8px;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+
+/* ============================================================ ROOMS ============================================================ */
+.rooms-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:14px}
+.rooms-note{font-size:.86rem;color:var(--ink-soft);margin-bottom:40px;max-width:70ch}
+.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,2.6vw,34px)}
+.room{position:relative;background:var(--white);border-radius:6px;overflow:hidden;box-shadow:var(--shadow-sm);
+  border:1px solid var(--line-soft);display:flex;flex-direction:column;cursor:pointer;
+  transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s var(--ease)}
+.room:hover{transform:translateY(-7px);box-shadow:var(--shadow-md);border-color:var(--sand-deep)}
+.room__hit{position:absolute;inset:0;z-index:4;border-radius:6px}
+.room__hit:focus-visible{outline:3px solid var(--ochre-deep);outline-offset:3px}
+.room:hover .room__foot .link-arrow{color:var(--terra-deep)}
+.room:hover .room__foot .link-arrow svg{transform:translateX(6px)}
+.room__img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--sand-deep)}
+.room__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.room:hover .room__img img{transform:scale(1.06)}
+.room__badge{position:absolute;top:14px;left:14px;background:rgba(42,33,26,.82);color:#fff;
+  font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:2px;
+  backdrop-filter:blur(3px)}
+.room__size{position:absolute;bottom:14px;right:14px;background:rgba(251,247,239,.92);color:var(--ink);
+  font-size:.72rem;font-weight:600;letter-spacing:.06em;padding:5px 11px;border-radius:2px}
+.room__body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+.room__body h3{font-size:1.44rem;margin-bottom:12px;line-height:1.12}
+.room__body p{font-size:.95rem;color:var(--ink-soft);line-height:1.6;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.chip{font-size:.72rem;letter-spacing:.03em;color:var(--olive-deep);background:var(--sand);
+  border:1px solid var(--line-soft);padding:5px 11px;border-radius:100px}
+.room__foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line-soft)}
+
+/* ============================================================ FACILITIES ============================================================ */
+.facility-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2vw,26px);margin-top:52px}
+.facility{background:var(--white);border:1px solid var(--line-soft);border-radius:6px;padding:30px 26px;
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s}
+.facility:hover{transform:translateY(-5px);box-shadow:var(--shadow-sm);border-color:var(--sand-deep)}
+.facility .ic{width:46px;height:46px;color:var(--terra);margin-bottom:18px}
+.facility .ic svg{width:100%;height:100%}
+.facility h3{font-size:1.16rem;margin-bottom:9px}
+.facility p{font-size:.9rem;color:var(--ink-soft);line-height:1.58}
+
+/* ============================================================ BREAKFAST (editorial trio) ============================================================ */
+.dining-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,80px);align-items:center}
+.dining-figs{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:16px}
+.dining-figs .f1{grid-row:1/3;border-radius:6px 6px 6px 6px;overflow:hidden;box-shadow:var(--shadow-md)}
+.dining-figs .f1 img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.dining-figs .f2,.dining-figs .f3{border-radius:6px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.dining-figs img{width:100%;height:100%;object-fit:cover}
+.dining-figs .f2 img,.dining-figs .f3 img{aspect-ratio:1/1}
+.dining-notes{margin-top:26px;display:flex;flex-direction:column;gap:2px}
+.dining-note{display:flex;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)}
+.band.ink .dining-note{border-color:rgba(255,255,255,.14)}
+.dining-note .dot{flex:none;width:34px;height:34px;border-radius:var(--arch);border:1.5px solid var(--ochre);
+  display:flex;align-items:center;justify-content:center;color:var(--ochre);font-family:var(--serif);font-size:.9rem}
+.dining-note b{display:block;font-family:var(--serif);font-size:1.14rem;color:#fbf3e7;margin-bottom:3px;font-weight:400}
+.dining-note span{font-size:.9rem;color:#d9c8b2;line-height:1.55}
+.band.ink .pullquote{color:#f0c891;border-color:var(--ochre)}
+.band.ink .lede{color:#dcccb6}
+
+/* ============================================================ POOL / VIEW (full-bleed) ============================================================ */
+.showcase{position:relative;min-height:82vh;display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.showcase__bg{position:absolute;inset:0;z-index:-2}
+.showcase__bg img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.showcase__scrim{position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,rgba(24,17,11,.82) 0%,rgba(24,17,11,.5) 42%,rgba(24,17,11,.05) 78%)}
+.showcase__card{max-width:540px;color:#fff}
+.showcase__card h2{color:#fff;margin:20px 0 20px}
+.showcase__card p{color:rgba(255,255,255,.92);font-size:1.08rem;line-height:1.66;font-weight:300}
+
+/* ============================================================ EXPLORE (alternating bands) ============================================================ */
+.exp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center;margin-bottom:clamp(50px,7vw,96px)}
+.exp:last-child{margin-bottom:0}
+.exp__img{border-radius:6px;overflow:hidden;box-shadow:var(--shadow-md);position:relative}
+.exp__img img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .9s var(--ease)}
+.exp:hover .exp__img img{transform:scale(1.05)}
+.exp:nth-child(even) .exp__txt{order:-1}
+.exp__txt h3{font-size:clamp(1.6rem,2.7vw,2.3rem);margin:16px 0 16px}
+.exp__txt p{color:var(--ink-soft);max-width:52ch}
+
+/* ============================================================ GALLERY (mosaic w/ archway accent) ============================================================ */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:14px;margin-top:52px}
+.gcell{overflow:hidden;border-radius:6px;box-shadow:var(--shadow-sm);position:relative}
+.gcell img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gcell:hover img{transform:scale(1.07)}
+.gcell.wide{grid-column:span 2}
+.gcell.tall{grid-row:span 2}
+.gcell.arch img{border-radius:0}
+.gcell.arch{border-radius:120px 120px 6px 6px}
+.gcell{cursor:zoom-in}
+.gcell::after{content:"";position:absolute;inset:0;background:rgba(28,20,13,0);transition:background .4s var(--ease);pointer-events:none}
+.gcell:hover::after{background:rgba(28,20,13,.14)}
+.gcell .zoom{position:absolute;bottom:12px;right:12px;width:34px;height:34px;border-radius:50%;
+  background:rgba(251,247,239,.92);color:var(--ink);display:flex;align-items:center;justify-content:center;
+  opacity:0;transform:translateY(6px);transition:opacity .35s var(--ease),transform .35s var(--ease);pointer-events:none}
+.gcell:hover .zoom{opacity:1;transform:none}
+.gcell .zoom svg{width:17px;height:17px}
+.gcell:focus-visible{outline:3px solid var(--ochre-deep);outline-offset:3px}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:1600;display:none;align-items:center;justify-content:center;padding:4vh 4vw;
+  background:rgba(20,14,8,.9);backdrop-filter:blur(6px);cursor:zoom-out}
+.lightbox.open{display:flex;animation:fadein .28s var(--ease)}
+.lightbox figure{margin:0;max-width:min(1100px,94vw);max-height:92vh;display:flex;flex-direction:column;gap:12px;align-items:center}
+.lightbox img{max-width:100%;max-height:84vh;object-fit:contain;border-radius:4px;box-shadow:var(--shadow-lg);cursor:default}
+.lightbox figcaption{color:#e9dcc8;font-size:.9rem;text-align:center;max-width:60ch}
+.lightbox__close{position:absolute;top:20px;right:22px;width:48px;height:48px;border-radius:50%;
+  background:rgba(251,247,239,.14);color:#fff;display:flex;align-items:center;justify-content:center;transition:background .25s}
+.lightbox__close:hover{background:rgba(251,247,239,.26)}
+.lightbox__close svg{width:24px;height:24px}
+.lightbox__nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;
+  background:rgba(251,247,239,.12);color:#fff;display:flex;align-items:center;justify-content:center;transition:background .25s}
+.lightbox__nav:hover{background:rgba(251,247,239,.24)}
+.lightbox__nav svg{width:26px;height:26px}
+.lightbox__prev{left:16px}.lightbox__next{right:16px}
+@media (max-width:600px){.lightbox__nav{width:44px;height:44px}}
+
+/* floating "Reservar" bar — handy booking access on scroll */
+.fab-book{position:fixed;right:22px;bottom:22px;z-index:850;display:inline-flex;align-items:center;gap:.55em;
+  background:var(--terra);color:#fff;font-family:var(--sans);font-weight:600;font-size:.86rem;letter-spacing:.05em;
+  text-transform:uppercase;padding:14px 24px;border-radius:100px;box-shadow:var(--shadow-md);
+  opacity:0;visibility:hidden;transform:translateY(20px) scale(.96);
+  transition:opacity .4s var(--ease),transform .4s var(--ease),background .25s,visibility .4s}
+.fab-book.show{opacity:1;visibility:visible;transform:none}
+.fab-book:hover{background:var(--terra-deep);transform:translateY(-2px)}
+.fab-book svg{width:18px;height:18px}
+@media (max-width:600px){.fab-book{right:14px;bottom:14px;padding:13px 20px;font-size:.8rem}}
+@media (prefers-reduced-motion:reduce){.fab-book{transition:opacity .3s}}
+
+/* ============================================================ LOCATION ============================================================ */
+.loc-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,5vw,64px);align-items:start}
+.map-box{position:relative;border-radius:6px;overflow:hidden;min-height:420px;box-shadow:var(--shadow-md);
+  background:var(--sand-deep)}
+.map-consent{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;gap:16px;padding:32px;
+  background:linear-gradient(135deg,#e7d9c0,#d8c4a4)}
+.map-consent .mc-ic{width:52px;height:52px;color:var(--olive-deep)}
+.map-consent h3{font-size:1.4rem}
+.map-consent p{font-size:.9rem;color:var(--olive-deep);max-width:38ch}
+.map-box iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+.map-open{display:inline-block;margin-top:14px;font-size:.86rem;color:var(--terra);font-weight:600}
+.loc-info h3{font-size:1.05rem;letter-spacing:.02em;margin-bottom:6px}
+.loc-block{margin-bottom:26px}
+.loc-block .label{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre-deep);margin-bottom:6px}
+.loc-block a,.loc-block address{font-style:normal;color:var(--ink);font-size:1.02rem;line-height:1.5}
+.loc-block a:hover{color:var(--terra)}
+.dist-table{border-top:1px solid var(--line);margin-top:6px}
+.dist-row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line-soft);font-size:.94rem}
+.dist-row .place{color:var(--ink)}
+.dist-row .dist{color:var(--olive-deep);font-weight:600;white-space:nowrap}
+
+/* ============================================================ BOOKING / FORM ============================================================ */
+.book-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,5vw,72px);align-items:start}
+.book-aside h2{margin:18px 0 18px}
+.book-aside .lede{margin-bottom:26px}
+.benefits{list-style:none;display:flex;flex-direction:column;gap:14px;margin-bottom:30px}
+.benefits li{display:flex;gap:12px;align-items:flex-start;font-size:1rem;color:var(--ink-soft)}
+.benefits li svg{width:22px;height:22px;color:var(--terra);flex:none;margin-top:2px}
+.book-contact{padding-top:24px;border-top:1px solid var(--line)}
+.book-contact a{display:flex;align-items:center;gap:11px;padding:7px 0;color:var(--ink);font-size:1.02rem}
+.book-contact a:hover{color:var(--terra)}
+.book-contact svg{width:20px;height:20px;color:var(--ochre-deep);flex:none}
+
+.form-card{background:var(--white);border:1px solid var(--line-soft);border-radius:8px;
+  padding:clamp(26px,3.4vw,42px);box-shadow:var(--shadow-md)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{margin-bottom:18px;display:flex;flex-direction:column}
+.field.full{grid-column:1/-1}
+.field label{font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-soft);margin-bottom:7px}
+.field input,.field select,.field textarea{font-family:inherit;font-size:1rem;color:var(--ink);
+  background:var(--cream);border:1px solid var(--line);border-radius:4px;padding:13px 14px;
+  min-height:50px;transition:border-color .25s,box-shadow .25s;width:100%}
+.field textarea{min-height:110px;resize:vertical;line-height:1.5}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ochre);
+  box-shadow:0 0 0 3px rgba(199,126,46,.16)}
+.consent{display:flex;gap:11px;align-items:flex-start;font-size:.88rem;color:var(--ink-soft);margin-bottom:8px;line-height:1.5}
+.consent input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--terra)}
+.consent a{color:var(--terra);text-decoration:underline;text-underline-offset:2px}
+.enquiry-note{font-size:.82rem;color:var(--olive-deep);background:var(--sand);border-radius:4px;
+  padding:11px 14px;margin:14px 0 18px;display:flex;gap:9px;align-items:flex-start}
+.enquiry-note svg{width:18px;height:18px;flex:none;margin-top:1px;color:var(--olive-deep)}
+.form-card .btn-primary{width:100%}
+.form-foot{text-align:center;font-size:.8rem;color:var(--ink-soft);margin-top:14px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-success{display:none;text-align:center;padding:24px 8px}
+.form-success.show{display:block;animation:fadein .5s var(--ease)}
+@keyframes fadein{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.form-success .fs-ic{width:64px;height:64px;margin:0 auto 18px;color:var(--terra);
+  border:2px solid var(--ochre);border-radius:var(--arch);display:flex;align-items:center;justify-content:center}
+.form-success .fs-ic svg{width:34px;height:34px}
+.form-success h3{font-size:1.7rem;margin-bottom:12px}
+.form-success p{color:var(--ink-soft);max-width:42ch;margin:0 auto}
+
+/* ============================================================ FAQ ============================================================ */
+.faq-wrap{max-width:820px;margin:44px auto 0}
+.faq__item{border-bottom:1px solid var(--line)}
+.faq__q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;
+  text-align:left;padding:22px 4px;font-family:var(--serif);font-size:clamp(1.1rem,1.7vw,1.32rem);color:var(--ink)}
+.faq__q .ix{flex:none;width:30px;height:30px;color:var(--terra);transition:transform .35s var(--ease)}
+.faq__q .ix svg{width:100%;height:100%}
+.faq__item.open .faq__q .ix{transform:rotate(45deg)}
+.faq__a{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.faq__a-inner{padding:0 4px 24px;color:var(--ink-soft);line-height:1.66;max-width:66ch}
+@media (prefers-reduced-motion:reduce){.faq__a{transition:none}}
+
+/* ============================================================ FOOTER ============================================================ */
+.footer{background:var(--ink);color:#cdbaa6;padding-top:clamp(64px,8vw,100px)}
+.footer__top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:56px;
+  border-bottom:1px solid rgba(255,255,255,.1)}
+.footer__brand .brand__name{color:#fbf3e7}
+.footer__brand p{margin-top:18px;font-size:.94rem;color:#b09d86;max-width:34ch;line-height:1.6}
+.footer__brand .lic{margin-top:16px;font-size:.78rem;letter-spacing:.06em;color:#8f7d68}
+.footer__col h4{font-family:var(--sans);font-size:.76rem;font-weight:700;letter-spacing:.2em;
+  text-transform:uppercase;color:#e0c9a6;margin-bottom:18px}
+.footer__col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.footer__col a{font-size:.94rem;color:#b09d86;transition:color .25s}
+.footer__col a:hover{color:#fbf3e7}
+.footer__bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;
+  padding:26px 0 30px}
+.footer__bottom .copy{font-size:.84rem;color:#8f7d68}
+.footer__legal{display:flex;gap:22px}
+.footer__legal a{font-size:.84rem;color:#b09d86}
+.footer__legal a:hover{color:#fbf3e7}
+.credit{text-align:center;padding:16px 0 26px;font-size:.8rem;color:#7d6c58;
+  border-top:1px solid rgba(255,255,255,.07)}
+.credit a{color:#a8906f;font-weight:600}
+.credit a:hover{color:var(--ochre)}
+.socials{display:flex;gap:12px;margin-top:20px}
+.socials a{width:38px;height:38px;border:1px solid rgba(255,255,255,.18);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:#b09d86;transition:all .3s var(--ease)}
+.socials a:hover{background:var(--ochre);border-color:var(--ochre);color:#fff;transform:translateY(-2px)}
+.socials svg{width:18px;height:18px}
+
+/* ============================================================ LEGAL OVERLAY ============================================================ */
+.legal-overlay{position:fixed;inset:0;z-index:1500;display:none;align-items:flex-start;justify-content:center;
+  padding:5vh 16px;background:rgba(28,20,13,.62);backdrop-filter:blur(4px);overflow-y:auto}
+.legal-overlay.open{display:flex;animation:fadein .3s var(--ease)}
+.legal-panel{background:var(--cream);max-width:820px;width:100%;border-radius:8px;box-shadow:var(--shadow-lg);
+  position:relative;margin:auto}
+.legal-panel__head{position:sticky;top:0;background:var(--cream);display:flex;justify-content:flex-end;
+  padding:16px 18px 8px;border-radius:8px 8px 0 0;z-index:2}
+.legal-close{width:44px;height:44px;border-radius:50%;background:var(--sand);color:var(--ink);
+  display:flex;align-items:center;justify-content:center;transition:background .25s}
+.legal-close:hover{background:var(--sand-deep)}
+.legal-close svg{width:22px;height:22px}
+.legal-body{padding:6px clamp(24px,4vw,52px) clamp(36px,5vw,56px)}
+.legal-eyebrow{font-family:var(--sans);font-size:.74rem;font-weight:600;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--ochre-deep);display:block;margin-bottom:10px}
+.legal-body h2{font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:18px}
+.legal-body h3{font-size:1.16rem;margin:26px 0 8px;color:var(--ink)}
+.legal-body p,.legal-body .legal-row{color:var(--ink-soft);font-size:.96rem;line-height:1.68;margin-bottom:10px}
+.legal-body .lead{font-size:1.06rem;color:var(--ink);margin-bottom:20px}
+.legal-body a{color:var(--terra);text-decoration:underline;text-underline-offset:2px}
+.legal-block{background:var(--sand);border-radius:6px;padding:20px 22px;margin:14px 0;display:flex;flex-direction:column;gap:4px}
+.legal-block .legal-row{margin:0}
+.legal-todo{background:#fbe6c8;color:#8a5a12;padding:1px 7px;border-radius:3px;font-size:.86em;font-weight:500}
+
+/* ============================================================
+   HANDCRAFT LAYER — quiet, place-rooted: limewash grain, bespoke
+   line-illustration, self-drawing strokes, editorial folios, marginalia.
+   All original SVG art (no stock/AI). Restraint is the brief.
+   ============================================================ */
+/* limewash / paper grain — very low opacity, fixed, non-interactive */
+body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:180px 180px}
+.band.ink::after,.showcase::after,.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.06;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:180px 180px}
+.band.ink,.showcase,.hero{position:relative}
+.wrap,#nav,.hero__inner,.showcase .wrap{position:relative;z-index:2}
+
+/* bespoke line-illustration base */
+.ill{display:block;color:var(--ochre-deep);fill:none;stroke:currentColor}
+.ill *{vector-effect:non-scaling-stroke}
+.ill--ink{color:var(--ink)}
+.ill--soft{color:var(--sand-deep)}
+.ill--gold{color:#e6b877}
+
+/* self-drawing stroke (pathLength-normalised → length-independent) */
+.draw [data-draw]{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.5s var(--ease)}
+.draw [data-draw].d-b{transition-delay:.18s}
+.draw [data-draw].d-c{transition-delay:.36s}
+.draw.is-visible [data-draw]{stroke-dashoffset:0}
+@media (prefers-reduced-motion:reduce){.draw [data-draw]{transition:none;stroke-dashoffset:0}}
+
+/* illustrated divider — a drawn line flanked by hairlines */
+.ill-divider{display:flex;align-items:center;justify-content:center;gap:22px;margin:0 auto;max-width:760px;color:var(--ochre)}
+.ill-divider::before,.ill-divider::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--line) 40%,var(--line))}
+.ill-divider::after{background:linear-gradient(270deg,transparent,var(--line) 40%,var(--line))}
+.ill-divider .ill{width:92px;height:auto;flex:none}
+.ill-skyline{width:min(680px,86%);height:auto;margin:0 auto;color:var(--ochre-deep);display:block}
+.band.ink .ill-skyline{color:#e6b877}
+.hero-skyline{width:min(320px,58%);height:auto;color:#f2d9b0;margin-bottom:22px;
+  filter:drop-shadow(0 2px 12px rgba(15,10,5,.6))}
+
+/* refined editorial folio (oversized section number) */
+.folio{display:flex;align-items:baseline;gap:16px;margin-bottom:6px}
+.folio .fig{font-family:var(--serif);font-size:clamp(2.4rem,4vw,3.4rem);line-height:.8;color:var(--ochre);
+  -webkit-text-stroke:0;position:relative}
+.folio .fig::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--ochre);opacity:.5}
+.folio .eyebrow{margin-bottom:6px}
+.section-head.center .folio{justify-content:center}
+
+/* marginalia — small rotated note, letter-spaced (editorial) */
+.margin-note{font-family:var(--sans);font-size:.66rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--olive-deep);writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;opacity:.72}
+.story-figs .margin-note{position:absolute;left:-38px;top:8%;height:auto}
+
+/* botanical accent inline */
+.sprig{width:34px;height:34px;color:var(--olive);flex:none;fill:none;stroke:currentColor}
+
+/* text following an arch (decorative ornament) */
+.arch-word{display:block;margin:0 auto;width:min(420px,80%);height:auto;color:var(--ochre-deep);overflow:visible}
+.arch-word text{font-family:var(--serif);letter-spacing:.42em;text-transform:uppercase;font-size:12px;fill:currentColor}
+.band.ink .arch-word{color:#e6b877}
+
+/* hand-drawn Além Rio map — artful click-to-load placeholder */
+.map-consent--ill{background:var(--cream);padding:0;display:block}
+.map-ill{position:absolute;inset:0;width:100%;height:100%;padding:20px}
+.map-consent__bar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;
+  gap:12px;padding:16px 18px;background:linear-gradient(0deg,var(--cream) 46%,rgba(251,247,239,0))}
+.map-consent__meta{display:flex;flex-direction:column;gap:3px}
+.map-coords{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--olive-deep);font-weight:600}
+.map-priv{font-size:.72rem;color:var(--ink-soft)}
+.btn-sm{padding:10px 18px;min-height:42px;font-size:.76rem;flex:none}
+
+/* ============================================================
+   CINEMA LAYER (PHASE 4) — hero choreography, editorial ticker,
+   curtain image reveals, live availability board, scroll progress.
+   Same restraint, more theatre. All local, reduced-motion safe.
+   ============================================================ */
+/* scroll progress hairline */
+#scrollProgress{position:fixed;top:0;left:0;height:3px;width:0;z-index:950;pointer-events:none;
+  background:linear-gradient(90deg,var(--ochre),var(--terra))}
+
+/* hero choreography — staged rise + slow Ken-Burns settle */
+@keyframes heroRise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.hero__inner>*{animation:heroRise 1s var(--ease) both}
+.hero__inner>*:nth-child(1){animation-delay:.12s}
+.hero__inner>*:nth-child(2){animation-delay:.28s}
+.hero__inner>*:nth-child(3){animation-delay:.44s}
+.hero__inner>*:nth-child(4){animation-delay:.62s}
+.hero__inner>*:nth-child(5){animation-delay:.8s}
+.hero__inner>*:nth-child(6){animation-delay:1s}
+@keyframes heroKb{from{transform:scale(1.09)}to{transform:none}}
+.hero__bg img{animation:heroKb 6.5s var(--ease) both;transform-origin:center 42%}
+@media (prefers-reduced-motion:reduce){
+  .hero__inner>*{animation:none}
+  .hero__bg img{animation:none}
+}
+
+/* editorial ticker — a slow procession of the place's names */
+.ticker{background:var(--sand);border-block:1px solid var(--line-soft);overflow:hidden;padding:13px 0;position:relative}
+.ticker__track{display:flex;width:max-content;position:relative;z-index:2;animation:tickerMove 52s linear infinite}
+.ticker:hover .ticker__track{animation-play-state:paused}
+.ticker__half{display:flex;flex:none;align-items:center}
+.ticker__item{display:inline-flex;align-items:center;gap:28px;padding-right:28px;white-space:nowrap;
+  font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--ochre-deep)}
+.ticker__item svg{width:11px;height:11px;color:var(--ochre);opacity:.85;flex:none}
+@keyframes tickerMove{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker__track{animation:none}}
+
+/* curtain reveals — figures unveil top-to-bottom as their section enters */
+.story-figs .fig-main,.story-figs .fig-sub,.dining-figs .f1,.dining-figs .f2,.dining-figs .f3,
+.exp .exp__img,.gallery .gcell{clip-path:inset(0 0 100% 0);transition:clip-path 1.05s var(--ease) .12s}
+.story-figs.is-visible .fig-main,.story-figs.is-visible .fig-sub,
+.dining-figs.is-visible .f1,.dining-figs.is-visible .f2,.dining-figs.is-visible .f3,
+.exp.is-visible .exp__img,.gallery.is-visible .gcell{clip-path:inset(0 0 0 0)}
+.story-figs .fig-sub{transition-delay:.34s}
+.dining-figs .f2{transition-delay:.3s}.dining-figs .f3{transition-delay:.46s}
+.gallery .gcell:nth-child(2){transition-delay:.22s}.gallery .gcell:nth-child(3){transition-delay:.3s}
+.gallery .gcell:nth-child(4){transition-delay:.38s}.gallery .gcell:nth-child(5){transition-delay:.46s}
+.gallery .gcell:nth-child(6){transition-delay:.54s}.gallery .gcell:nth-child(7){transition-delay:.62s}
+.gallery .gcell:nth-child(8){transition-delay:.7s}
+@media (prefers-reduced-motion:reduce){
+  .story-figs .fig-main,.story-figs .fig-sub,.dining-figs .f1,.dining-figs .f2,.dining-figs .f3,
+  .exp .exp__img,.gallery .gcell{clip-path:none;transition:none}
+}
+
+/* rotating seal — circular text badge on the story figures */
+.spin-badge{position:absolute;right:-34px;top:-44px;width:118px;height:118px;z-index:3;
+  color:var(--ochre-deep);pointer-events:none}
+.spin-badge svg{width:100%;height:100%;overflow:visible;animation:spinSeal 30s linear infinite}
+.spin-badge text{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;fill:currentColor}
+@keyframes spinSeal{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spin-badge svg{animation:none}}
+@media (max-width:1024px){.spin-badge{right:-8px;top:-30px;width:92px;height:92px}}
+
+/* nights note in the booking form */
+.nights-note{margin:-4px 0 16px;font-size:.85rem;font-weight:500;color:var(--olive-deep);
+  background:var(--sand);border-radius:4px;padding:9px 13px}
+.nights-note[hidden]{display:none}
+.form-card.flash{animation:formFlash 1.6s var(--ease)}
+@keyframes formFlash{0%{box-shadow:0 0 0 0 rgba(199,126,46,0)}30%{box-shadow:0 0 0 6px rgba(199,126,46,.4)}100%{box-shadow:var(--shadow-md)}}
+
+/* lightbox counter */
+.lightbox__count{position:absolute;top:32px;left:26px;color:#e9dcc8;font-size:.84rem;letter-spacing:.16em}
+
+/* deeper showcase parallax needs bleed */
+.showcase__bg{inset:-12% 0}
+.showcase__bg img{will-change:transform}
+
+/* ============================================================
+   AVAILABILITY BOARD (demo) — the reception ledger, at night
+   ============================================================ */
+.avail-grid{display:grid;grid-template-columns:.9fr 1.35fr;gap:clamp(36px,5vw,72px);align-items:start}
+.avail-grid>*{min-width:0} /* prevent the day-strip's intrinsic width from blowing out the 1fr track */
+.avail-live{display:flex;align-items:center;gap:12px;margin:4px 0 22px;color:#e9dcc8;font-size:.96rem;flex-wrap:wrap}
+.avail-live b{font-family:var(--serif);font-size:1.18rem;color:#fbf3e7;font-weight:400}
+.avail-sun{color:#c8b394;font-size:.86rem}
+.pulse{position:relative;width:10px;height:10px;border-radius:50%;background:var(--ochre);flex:none}
+.pulse::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1.5px solid var(--ochre);
+  animation:pulseRing 2.4s var(--ease) infinite}
+@keyframes pulseRing{from{transform:scale(.55);opacity:.9}to{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){.pulse::after{animation:none;opacity:0}}
+.avail-legend{list-style:none;display:flex;gap:18px;flex-wrap:wrap;margin-bottom:22px;font-size:.85rem;color:#d9c8b2}
+.avail-legend li{display:flex;align-items:center;gap:8px}
+.avail-legend .dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.dot--free{background:var(--ochre)}
+.dot--low{background:var(--terra)}
+.dot--full{background:rgba(251,247,239,.25)}
+.avail-note{display:flex;gap:9px;font-size:.83rem;color:#c8b394;line-height:1.55;max-width:46ch;
+  border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.avail-note svg{width:17px;height:17px;flex:none;margin-top:2px}
+.avail-board{position:relative;background:rgba(251,247,239,.045);border:1px solid rgba(255,255,255,.13);
+  border-radius:10px;padding:clamp(20px,2.8vw,34px);box-shadow:var(--shadow-lg)}
+.avail-demo{position:absolute;top:-13px;right:22px;background:var(--ochre);color:#241a10;
+  font-size:.64rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;padding:5px 13px;border-radius:100px}
+.day-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:9px}
+.day{display:flex;flex-direction:column;align-items:center;gap:2px;padding:13px 4px 11px;min-width:0;
+  background:rgba(251,247,239,.05);border:1px solid rgba(255,255,255,.1);border-radius:8px;color:#e9dcc8;
+  position:relative;transition:transform .3s var(--ease),border-color .3s,background .3s,box-shadow .3s}
+.day:hover:not(:disabled){border-color:var(--ochre);background:rgba(251,247,239,.09);transform:translateY(-3px)}
+.day__wd{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:#b09d86}
+.day__num{font-family:var(--serif);font-size:1.48rem;line-height:1.1;color:#fbf3e7}
+.day__mo{font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:#8f7d68}
+.day__meter{width:72%;height:3px;border-radius:2px;background:rgba(255,255,255,.14);margin-top:7px;overflow:hidden}
+.day__meter i{display:block;height:100%;width:var(--p,0%);background:var(--ochre);border-radius:2px}
+.day.is-low .day__meter i{background:var(--terra)}
+.day__count{font-size:.62rem;letter-spacing:.04em;color:#c8b394;margin-top:4px;white-space:nowrap}
+.day.is-full{opacity:.4;cursor:not-allowed}
+.day.is-today::after{content:attr(data-today);position:absolute;top:-9px;left:50%;transform:translateX(-50%);
+  background:var(--ink);border:1px solid var(--ochre);color:var(--ochre);font-size:.54rem;font-weight:600;
+  letter-spacing:.16em;text-transform:uppercase;padding:2px 8px;border-radius:100px;white-space:nowrap}
+.day[aria-pressed="true"]{background:var(--ochre);border-color:var(--ochre);
+  box-shadow:0 12px 30px -12px rgba(199,126,46,.7)}
+.day[aria-pressed="true"] .day__wd,.day[aria-pressed="true"] .day__mo{color:rgba(36,26,16,.72)}
+.day[aria-pressed="true"] .day__num,.day[aria-pressed="true"] .day__count{color:#241a10}
+.day[aria-pressed="true"] .day__meter{background:rgba(36,26,16,.25)}
+.day[aria-pressed="true"] .day__meter i{background:#241a10}
+.avail-sum{border-top:1px solid rgba(255,255,255,.14);margin-top:22px;padding-top:20px;
+  display:flex;flex-direction:column;gap:14px}
+.avail-sum__head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.avail-sum__head b{font-family:var(--serif);font-size:clamp(1.25rem,2vw,1.55rem);font-weight:400;color:#fbf3e7}
+.avail-sum__head b::first-letter{text-transform:uppercase}
+.avail-sum__head span{font-size:.9rem;color:#d9c8b2}
+.avail-chips{display:flex;flex-wrap:wrap;gap:8px}
+.avail-chip{font-size:.8rem;letter-spacing:.02em;color:#f3e9db;background:rgba(251,247,239,.07);
+  border:1px solid rgba(255,255,255,.16);padding:8px 15px;border-radius:100px;
+  transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.avail-chip:hover{background:var(--ochre);border-color:var(--ochre);color:#241a10;transform:translateY(-2px)}
+.avail-sum .btn{align-self:flex-start}
+.avail-empty{color:#c8b394;font-size:.95rem}
+@media (max-width:1024px){.avail-grid{grid-template-columns:1fr;gap:40px}}
+@media (max-width:680px){
+  .day-strip{display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:8px;
+    padding:12px 4px 10px;margin-inline:-4px;scrollbar-width:thin}
+  .day{flex:0 0 74px;scroll-snap-align:start}
+  .avail-demo{right:14px}
+}
+
+/* ============================================================ RESPONSIVE ============================================================ */
+@media (max-width:1024px){
+  .nav-links{display:none}
+  .nav-toggle{display:flex}
+  .nav-cta{display:none}
+  .story-grid{grid-template-columns:1fr;gap:56px}
+  .story-figs{max-width:460px;margin:0 auto}
+  .story-figs .margin-note{display:none}
+  .room-grid{grid-template-columns:repeat(2,1fr)}
+  .facility-grid{grid-template-columns:repeat(2,1fr)}
+  .dining-grid,.book-grid,.loc-grid{grid-template-columns:1fr;gap:44px}
+  .exp{grid-template-columns:1fr;gap:26px}
+  .exp:nth-child(even) .exp__txt{order:0}
+  .exp__img{max-width:600px}
+  .gallery{grid-template-columns:repeat(3,1fr);grid-auto-rows:170px}
+}
+@media (max-width:680px){
+  body{font-size:16px}
+  .stats{grid-template-columns:repeat(2,1fr);gap:28px 18px}
+  .room-grid{grid-template-columns:1fr;max-width:440px;margin-inline:auto}
+  .facility-grid{grid-template-columns:1fr 1fr;gap:14px}
+  .facility{padding:22px 18px}
+  .form-row{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+  .gcell.wide{grid-column:span 2}
+  .gcell.tall{grid-row:span 1}
+  .footer__top{grid-template-columns:1fr 1fr;gap:34px}
+  .footer__brand{grid-column:1/-1}
+  .hero__trust{gap:12px}
+  .hero__trust .sep{display:none}
+  .story-figs .fig-sub{position:static;width:100%;margin-top:16px;border-radius:6px}
+  .story-figs .arch-badge{display:none}
+  .dining-figs{grid-template-columns:1fr 1fr}
+  .dining-figs .f1{grid-row:auto;grid-column:1/-1}
+  .dining-figs .f1 img{aspect-ratio:16/10}
+}
+@media (max-width:440px){
+  .brand__name{font-size:1.08rem}
+  .brand__name small{font-size:.5rem;letter-spacing:.28em;margin-top:3px}
+  .brand__mark{width:32px;height:32px}
+  .nav-right{gap:9px}
+  .lang-btn{padding:7px 8px;font-size:.68rem}
+}
+@media (max-width:400px){
+  .facility-grid{grid-template-columns:1fr}
+  .footer__top{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main" data-ui="skip">Saltar para o conteúdo</a>
+<div id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============================ NAV ============================ -->
+<header id="nav">
+  <div class="wrap navbar">
+    <a class="brand" href="#top" aria-label="Quinta do Vau — início">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none"><path d="M6 34V16c0-5 3.4-8 8-8s8 3 8 8v18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 34V19c0-4.4 3-7 7-7s7 2.6 7 7v15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand__name">Quinta do Vau<small>Mértola · Alentejo</small></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#story" data-ui="nav.story">A Quinta</a>
+      <a href="#rooms" data-ui="nav.rooms">Quartos</a>
+      <a href="#breakfast" data-ui="nav.breakfast">Mesa</a>
+      <a href="#explore" data-ui="nav.explore">Mértola</a>
+      <a href="#gallery" data-ui="nav.gallery">Galeria</a>
+      <a href="#location" data-ui="nav.location">Onde estamos</a>
+    </nav>
+
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang-btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <span class="nav-cta"><a href="#book" class="btn btn-primary" data-ui="nav.book">Reservar</a></span>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMobile" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-mobile" id="navMobile" aria-label="Menu">
+  <a href="#story" data-ui="nav.story">A Quinta</a>
+  <a href="#rooms" data-ui="nav.rooms">Quartos</a>
+  <a href="#availability" data-ui="nav.avail">Disponibilidade</a>
+  <a href="#breakfast" data-ui="nav.breakfast">Mesa</a>
+  <a href="#explore" data-ui="nav.explore">Mértola</a>
+  <a href="#gallery" data-ui="nav.gallery">Galeria</a>
+  <a href="#location" data-ui="nav.location">Onde estamos</a>
+  <a href="#book" data-ui="nav.book">Reservar</a>
+</nav>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============================ HERO ============================ -->
+<section class="hero" aria-label="Quinta do Vau">
+  <div class="hero__bg" id="heroBg">
+    <img src="media/hero-panorama.jpg" data-cms-src="hero.image" alt="O terraço da Quinta do Vau com mesas de esplanada e, ao fundo, a vila branca de Mértola a subir para o castelo, sobre o rio Guadiana" fetchpriority="high" onerror="this.style.display='none'" />
+  </div>
+  <div class="hero__scrim"></div>
+  <div class="hero__inner">
+    <svg class="ill hero-skyline reveal draw" viewBox="0 0 680 130" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path data-draw pathLength="1" d="M2 101 C 70 99 120 93 168 79 C 210 65 252 53 300 51 L346 51 C 442 63 560 85 678 92"/>
+      <path data-draw class="d-b" pathLength="1" d="M300 51 L300 31 L307 31 L307 25 L316 25 L316 31 L325 31 L325 25 L334 25 L334 31 L342 31 L342 51"/>
+      <path data-draw class="d-b" pathLength="1" d="M266 53 L266 33 L278 33 L278 53 M264 33 L272 22 L281 33 M272 22 L272 15"/>
+      <path data-draw class="d-c" pathLength="1" d="M356 55 l12 0 l0 7 l13 0 l0 6 l12 0 l0 7 l15 0 l0 7 l14 0 l0 7 l18 0"/>
+      <path data-draw class="d-c" pathLength="1" d="M2 115 C 120 109 240 121 360 115 C 480 109 600 119 678 115"/>
+      <path data-draw class="d-c" pathLength="1" d="M2 123 C 140 119 260 127 400 121 C 520 117 620 124 678 121"/>
+    </svg>
+    <span class="eyebrow hero__eyebrow" data-cms="hero.eyebrow">Mértola · Alentejo · Portugal</span>
+    <h1 class="h-xl"><span data-cms="hero.titleMain">A melhor vista</span> <em data-cms="hero.titleAccent">sobre Mértola</em></h1>
+    <p class="hero__sub" data-cms="hero.subtitle">Uma casa de campo debruçada sobre o rio Guadiana, de frente para o castelo e o casario branco da vila mais bonita do Baixo Alentejo.</p>
+    <div class="hero__cta">
+      <a href="#book" class="btn btn-primary" data-cms="hero.ctaPrimary">Pedir reserva</a>
+      <a href="#rooms" class="btn btn-ghost" data-cms="hero.ctaSecondary">Ver os quartos</a>
+    </div>
+    <div class="hero__trust">
+      <span class="hero__score"><b data-cms="hero.trustScore">8,9</b><span class="hero__stars" aria-hidden="true">★★★★★</span></span>
+      <span class="sep" aria-hidden="true"></span>
+      <span><b class="rate" data-cms="hero.trustRating">Fabuloso · Booking.com</b></span>
+      <span class="sep" aria-hidden="true"></span>
+      <span data-cms="hero.trustReviews">1.539 avaliações verificadas</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ TICKER (editorial procession) ============================ -->
+<div class="ticker" aria-hidden="true"><div class="ticker__track" id="tickerTrack"></div></div>
+
+<!-- ============================ STORY ============================ -->
+<section class="band" id="story">
+  <div class="wrap story-grid">
+    <div class="story-copy reveal">
+      <span class="eyebrow"><span class="num">01</span> <span data-cms="story.eyebrow">A Quinta</span></span>
+      <h2 class="h-lg" style="margin:20px 0 24px" data-cms="story.heading">Além rio, onde o Alentejo olha para a sua vila</h2>
+      <p class="dropcap" data-cms="story.p1">A Quinta do Vau fica em Além Rio, na margem do Guadiana, num ponto em que toda a Mértola histórica se abre em frente: o castelo, a igreja, o casario branco a descer até à água. É uma casa de acolhimento familiar, decorada com simplicidade e bom gosto, feita para se ficar a olhar.</p>
+      <p data-cms="story.p2">Os dias passam devagar. Começam com o pequeno-almoço servido à mesa, com a vila em fundo; seguem entre a piscina, a sala com lareira e os passeios pelo Parque Natural do Vale do Guadiana. Ao entardecer, a luz do Alentejo pousa no castelo — e percebe-se porque se volta sempre.</p>
+      <blockquote class="pullquote" data-cms="story.pullquote">Contemple a melhor vista sobre Mértola.</blockquote>
+      <a href="#rooms" class="btn btn-outline" data-cms="story.cta">Descobrir os quartos</a>
+    </div>
+    <div class="story-figs reveal d1 draw">
+      <span class="margin-note" aria-hidden="true">Além Rio · 37.63° N</span>
+      <span class="spin-badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120" fill="none">
+          <defs><path id="sealCirc" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+          <text><textPath href="#sealCirc" textLength="276" lengthAdjust="spacingAndGlyphs">A melhor vista sobre Mértola · Além Rio ·&#160;</textPath></text>
+          <path d="M60 47 l3.4 9.6 9.6 3.4 -9.6 3.4 -3.4 9.6 -3.4 -9.6 -9.6 -3.4 9.6 -3.4 Z" fill="currentColor" opacity=".9"/>
+        </svg>
+      </span>
+      <span class="arch-badge" aria-hidden="true">
+        <svg viewBox="0 0 60 60" fill="none"><path data-draw pathLength="1" d="M10 54V26c0-8 5-13 12-13s12 5 12 13v28" stroke="currentColor" stroke-width="2"/><path data-draw class="d-b" pathLength="1" d="M26 54V30c0-6 4.4-10 10-10s10 4 10 10v24" stroke="currentColor" stroke-width="2"/></svg>
+      </span>
+      <div class="fig-main"><img src="media/gallery-1.jpg" data-cms-src="story.imageMain" alt="A Quinta do Vau entre os olivais, com a vila de Mértola ao fundo" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="fig-sub"><img src="media/gallery-17.jpg" data-cms-src="story.imageSub" alt="A casa ao anoitecer, com a varanda em arco cor de ocre iluminada" loading="lazy" onerror="this.style.display='none'" /></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><b data-cms="story.stat1value">8</b><span data-cms="story.stat1label">Quartos &amp; apartamento</span></div>
+      <div class="stat"><b data-cms="story.stat2value">8,9</b><span data-cms="story.stat2label">Nota dos hóspedes</span></div>
+      <div class="stat"><b data-cms="story.stat3value">1x</b><span data-cms="story.stat3label">Piscina com vista</span></div>
+      <div class="stat"><b data-cms="story.stat4value">122 km</b><span data-cms="story.stat4label">Do Aeroporto de Faro</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ROOMS ============================ -->
+<section class="band sand" id="rooms">
+  <div class="wrap">
+    <div class="ill-divider reveal draw" style="margin-bottom:44px" aria-hidden="true">
+      <svg class="ill" viewBox="0 0 84 46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path data-draw pathLength="1" d="M10 44 V21 C 10 12 17 7 26 7 C 35 7 42 12 42 21 V44"/>
+        <path data-draw class="d-b" pathLength="1" d="M30 44 V26 C 30 18 36 14 44 14 C 52 14 58 18 58 26 V44"/>
+      </svg>
+    </div>
+    <div class="rooms-head reveal">
+      <div class="section-head">
+        <span class="eyebrow"><span class="num">02</span> <span data-cms="roomsSection.eyebrow">Ficar</span></span>
+        <h2 class="h-lg" style="margin:18px 0 16px" data-cms="roomsSection.heading">Oito formas de acordar com esta vista</h2>
+        <p class="lede" data-cms="roomsSection.intro">Oito quartos e um apartamento, todos com ar condicionado e casa de banho privativa. Quase todos olham para o rio, a serra ou o castelo — escolha o seu ângulo.</p>
+      </div>
+      <a class="link-arrow" href="#availability" style="margin-bottom:8px"><span data-ui="rooms.seeAvail">Ver disponibilidade</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <p class="rooms-note reveal"><strong data-cms="roomsSection.ratesFrom">Consulte a disponibilidade e os preços por pedido.</strong> <span data-cms="roomsSection.priceNote">Todos os quartos incluem Wi-Fi, estacionamento e acesso à piscina. Preço final e disponibilidade confirmados por pedido — sem oferta vinculativa.</span></p>
+    <div class="room-grid" id="roomGrid"><!-- rendered from rooms.json --></div>
+  </div>
+</section>
+
+<!-- ============================ AVAILABILITY (demo board) ============================ -->
+<section class="band ink" id="availability">
+  <div class="wrap avail-grid">
+    <div class="avail-aside reveal">
+      <span class="eyebrow light"><span class="num">03</span> <span data-ui="avail.eyebrow">Disponibilidade</span></span>
+      <h2 class="h-lg" style="margin:18px 0 18px" data-ui="avail.heading">Quartos livres, noite a noite</h2>
+      <p class="lede" data-ui="avail.lede">Escolha uma noite nos próximos catorze dias e veja que quartos estão livres — num clique, o pedido de reserva fica preparado.</p>
+      <div class="avail-live">
+        <span class="pulse" aria-hidden="true"></span>
+        <span><span data-ui="avail.clock">Agora em Mértola</span> · <b id="availClock">—:—</b></span>
+        <span class="avail-sun" id="availSun"></span>
+      </div>
+      <ul class="avail-legend">
+        <li><i class="dot dot--free" aria-hidden="true"></i><span data-ui="avail.legendFree">Disponível</span></li>
+        <li><i class="dot dot--low" aria-hidden="true"></i><span data-ui="avail.legendLow">Últimos quartos</span></li>
+        <li><i class="dot dot--full" aria-hidden="true"></i><span data-ui="avail.legendFull">Completo</span></li>
+      </ul>
+      <p class="avail-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        <span data-ui="avail.demoNote">Módulo em demonstração, com dados ilustrativos — a disponibilidade real é sempre confirmada por pedido, sem compromisso.</span>
+      </p>
+    </div>
+    <div class="avail-board reveal d1">
+      <span class="avail-demo" data-ui="avail.demo">Demonstração</span>
+      <div class="day-strip" id="dayStrip" role="group" data-ui-aria="avail.aria" aria-label="Calendário de disponibilidade (demonstração)"></div>
+      <div class="avail-sum" id="availSum" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FACILITIES ============================ -->
+<section class="band" id="facilities">
+  <div class="wrap">
+    <div class="ill-divider reveal draw" style="margin-bottom:44px" aria-hidden="true">
+      <svg class="ill" viewBox="0 0 84 46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path data-draw pathLength="1" d="M10 44 V21 C 10 12 17 7 26 7 C 35 7 42 12 42 21 V44"/>
+        <path data-draw class="d-b" pathLength="1" d="M30 44 V26 C 30 18 36 14 44 14 C 52 14 58 18 58 26 V44"/>
+      </svg>
+    </div>
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="num">04</span> <span data-cms="facilitiesSection.eyebrow">A casa</span></span>
+      <h2 class="h-lg" data-cms="facilitiesSection.heading">O que a casa oferece</h2>
+      <p class="lede" data-cms="facilitiesSection.lede">O essencial para ficar sem pressa: piscina, sombra, uma sala com lareira e o pequeno-almoço servido de frente para a vila.</p>
+    </div>
+    <div class="facility-grid" id="facilityGrid"><!-- rendered from facilities.json --></div>
+  </div>
+</section>
+
+<!-- ============================ BREAKFAST ============================ -->
+<section class="band ink" id="breakfast">
+  <div class="wrap dining-grid">
+    <div class="dining-figs reveal">
+      <div class="f1"><img src="media/breakfast-view.jpg" data-cms-src="breakfast.image1" alt="Pequeno-almoço servido no terraço, com sumo, fruta e pão, e a vila de Mértola em fundo" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="f2"><img src="media/gallery-8.jpg" data-cms-src="breakfast.image2" alt="Pormenor da casa da Quinta do Vau" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="f3"><img src="media/gallery-19.jpg" data-cms-src="breakfast.image3" alt="Ambiente da Quinta do Vau" loading="lazy" onerror="this.style.display='none'" /></div>
+    </div>
+    <div class="dining-txt reveal d1">
+      <span class="eyebrow light"><span class="num">05</span> <span data-cms="breakfast.eyebrow">À mesa</span></span>
+      <h2 class="h-lg" style="margin:18px 0 18px" data-cms="breakfast.heading">O pequeno-almoço, com o castelo em frente</h2>
+      <p class="lede" data-cms="breakfast.lede">Servido à mesa, sem pressa: fruta fresca, pão, queijo e presunto da região, ovos, iogurte e sumo. O melhor lugar da casa à melhor hora do dia.</p>
+      <blockquote class="pullquote" data-cms="breakfast.pullquote">A vista é o primeiro prato.</blockquote>
+      <div class="dining-notes">
+        <div class="dining-note"><span class="dot" aria-hidden="true">I</span><div><b data-cms="breakfast.note1title">Fresco e regional</b><span data-cms="breakfast.note1text">Produtos frescos e sabores do Alentejo, servidos à mesa todas as manhãs.</span></div></div>
+        <div class="dining-note"><span class="dot" aria-hidden="true">II</span><div><b data-cms="breakfast.note2title">Ao ar livre</b><span data-cms="breakfast.note2text">Quando o tempo convida, o pequeno-almoço é no terraço, virado para Mértola.</span></div></div>
+        <div class="dining-note"><span class="dot" aria-hidden="true">III</span><div><b data-cms="breakfast.note3title">A qualquer ritmo</b><span data-cms="breakfast.note3text">Sem filas nem buffet apinhado — apenas uma mesa, a sua, com tempo.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ POOL / SHOWCASE ============================ -->
+<section class="showcase" id="pool" aria-label="A piscina e o vale">
+  <div class="showcase__bg"><img src="media/pool.jpg" data-cms-src="poolview.image" alt="A piscina exterior da Quinta do Vau debruçada sobre o vale do Guadiana" loading="lazy" onerror="this.style.display='none'" /></div>
+  <div class="showcase__scrim"></div>
+  <div class="wrap">
+    <div class="showcase__card reveal">
+      <span class="eyebrow light"><span data-cms="poolview.eyebrow">Ao ar livre</span></span>
+      <h2 class="h-lg" data-cms="poolview.heading">A piscina, o vale e o silêncio</h2>
+      <p data-cms="poolview.text">A piscina exterior debruça-se sobre o vale do Guadiana. De um lado, a água; do outro, Mértola a subir para o castelo. É onde as tardes se esticam e o calor do Alentejo se torna um prazer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ EXPLORE ============================ -->
+<section class="band" id="explore">
+  <div class="wrap">
+    <div class="section-head center reveal draw" style="margin-bottom:clamp(46px,6vw,72px)">
+      <!-- bespoke hand-drawn Mértola skyline (original line art, self-draws on scroll) -->
+      <svg class="ill ill-skyline" viewBox="0 0 680 130" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-bottom:26px">
+        <path data-draw pathLength="1" d="M2 101 C 70 99 120 93 168 79 C 210 65 252 53 300 51 L346 51 C 442 63 560 85 678 92"/>
+        <path data-draw class="d-b" pathLength="1" d="M300 51 L300 31 L307 31 L307 25 L316 25 L316 31 L325 31 L325 25 L334 25 L334 31 L342 31 L342 51"/>
+        <path data-draw class="d-b" pathLength="1" d="M266 53 L266 33 L278 33 L278 53 M264 33 L272 22 L281 33 M272 22 L272 15"/>
+        <path data-draw class="d-c" pathLength="1" d="M356 55 l12 0 l0 7 l13 0 l0 6 l12 0 l0 7 l15 0 l0 7 l14 0 l0 7 l18 0"/>
+        <path data-draw class="d-c" pathLength="1" d="M2 115 C 120 109 240 121 360 115 C 480 109 600 119 678 115"/>
+        <path data-draw class="d-c" pathLength="1" d="M2 123 C 140 119 260 127 400 121 C 520 117 620 124 678 121"/>
+      </svg>
+      <span class="eyebrow centered"><span class="num">06</span> <span data-cms="explore.eyebrow">Ao redor</span></span>
+      <h2 class="h-lg" data-cms="explore.heading">Mértola e o Vale do Guadiana</h2>
+      <p class="lede" style="margin-inline:auto" data-cms="explore.lede">Uma das vilas mais antigas e bonitas de Portugal, num dos parques naturais mais selvagens do país.</p>
+    </div>
+
+    <article class="exp reveal">
+      <div class="exp__img"><img src="media/view-guadiana.jpg" data-cms-src="explore.b1image" alt="A vila de Mértola e o castelo refletidos no rio Guadiana" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="exp__txt">
+        <span class="eyebrow" data-cms="explore.b1eyebrow">Do outro lado do rio</span>
+        <h3 data-cms="explore.b1heading">A vila-museu e o castelo</h3>
+        <p data-cms="explore.b1text">Mértola é uma vila-museu: castelo medieval, igreja que já foi mesquita, ruínas romanas e um casario branco que desce até ao Guadiana. Atravessa-se o rio e percorre-se séculos a pé.</p>
+      </div>
+    </article>
+
+    <article class="exp reveal">
+      <div class="exp__img"><img src="media/gallery-11.jpg" data-cms-src="explore.b2image" alt="A paisagem do Vale do Guadiana junto a Mértola" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="exp__txt">
+        <span class="eyebrow" data-cms="explore.b2eyebrow">Rio e natureza</span>
+        <h3 data-cms="explore.b2heading">Parque Natural do Vale do Guadiana</h3>
+        <p data-cms="explore.b2text">Caminhadas, observação de aves, canoagem e pesca ao longo do Guadiana, e a cascata do Pulo do Lobo a norte. À noite, um dos céus mais escuros da Europa — Mértola faz parte da reserva Dark Sky Alqueva.</p>
+      </div>
+    </article>
+
+    <article class="exp reveal">
+      <div class="exp__img"><img src="media/gallery-25.jpg" data-cms-src="explore.b3image" alt="Arredores de Mértola e a antiga zona mineira" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="exp__txt">
+        <span class="eyebrow" data-cms="explore.b3eyebrow">Memória</span>
+        <h3 data-cms="explore.b3heading">Mina de São Domingos</h3>
+        <p data-cms="explore.b3text">A cerca de 20 minutos, a antiga mina de cobre e a sua aldeia contam a história industrial do Alentejo — hoje com praia fluvial para os dias de calor.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================ GALLERY ============================ -->
+<section class="band sand" id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="num">07</span> <span data-cms="gallerySection.eyebrow">A casa em imagens</span></span>
+      <h2 class="h-lg" data-cms="gallerySection.heading">Galeria</h2>
+      <p class="lede" data-cms="gallerySection.lede">Quartos, terraços e a vista que muda a cada hora do dia.</p>
+    </div>
+    <div class="gallery reveal">
+      <div class="gcell wide tall"><img src="media/gallery-17.jpg" data-cms-src="gallerySection.img1" alt="A casa ao anoitecer, com a varanda em arco cor de ocre iluminada" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gcell"><img src="media/gallery-9.jpg" data-cms-src="gallerySection.img2" alt="Vista aérea da Quinta do Vau entre os olivais e a piscina" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gcell"><img src="media/room-banheira.jpg" data-cms-src="gallerySection.img3" alt="Quarto com banheira junto à janela e vista para o rio Guadiana" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gcell wide"><img src="media/gallery-2.jpg" data-cms-src="gallerySection.img4" alt="Pormenor dos espaços da Quinta do Vau" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gcell"><img src="media/gallery-22.jpg" data-cms-src="gallerySection.img5" alt="Interior luminoso da casa" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gcell"><img src="media/gallery-10.jpg" data-cms-src="gallerySection.img6" alt="Espaços comuns da Quinta do Vau" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gcell"><img src="media/gallery-23.jpg" data-cms-src="gallerySection.img7" alt="Pormenor da propriedade com a vista ao fundo" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gcell"><img src="media/gallery-16.jpg" data-cms-src="gallerySection.img8" alt="A luz do Alentejo sobre a casa" loading="lazy" onerror="this.style.display='none'" /></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ LOCATION ============================ -->
+<section class="band" id="location">
+  <div class="wrap">
+    <div class="ill-divider reveal draw" style="margin-bottom:44px" aria-hidden="true">
+      <svg class="ill" viewBox="0 0 84 46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path data-draw pathLength="1" d="M10 44 V21 C 10 12 17 7 26 7 C 35 7 42 12 42 21 V44"/>
+        <path data-draw class="d-b" pathLength="1" d="M30 44 V26 C 30 18 36 14 44 14 C 52 14 58 18 58 26 V44"/>
+      </svg>
+    </div>
+    <div class="section-head reveal" style="margin-bottom:44px">
+      <span class="eyebrow"><span class="num">08</span> <span data-cms="location.eyebrow">Onde estamos</span></span>
+      <h2 class="h-lg" data-cms="location.heading">Além Rio, Mértola</h2>
+      <p class="lede" data-cms="location.intro">Na margem do Guadiana, em frente à vila histórica de Mértola. Estacionamento gratuito à porta; a 122 km do Aeroporto de Faro.</p>
+    </div>
+    <div class="loc-grid">
+      <div class="map-box reveal draw" id="locMap">
+        <div class="map-consent map-consent--ill" id="mapConsent">
+          <!-- bespoke hand-drawn "Além Rio" map (original line art) — the artful, privacy-first
+               placeholder; the real OpenStreetMap loads only on click. -->
+          <svg class="map-ill" viewBox="0 0 460 330" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path d="M236 -6 C 256 66 210 118 216 186 C 221 244 182 292 156 336 L206 336 C 232 292 271 244 266 186 C 260 118 306 66 286 -6 Z" fill="#2E6B6E" fill-opacity="0.11"/>
+            <path data-draw pathLength="1" d="M236 -6 C 256 66 210 118 216 186 C 221 244 182 292 156 336" stroke="#2E6B6E" stroke-opacity="0.5" stroke-width="1.4"/>
+            <path data-draw pathLength="1" d="M286 -6 C 306 66 260 118 266 186 C 260 244 232 292 206 336" stroke="#2E6B6E" stroke-opacity="0.5" stroke-width="1.4"/>
+            <path d="M246 92 q 13 6 26 0 M234 150 q 13 6 26 0 M224 210 q 13 6 26 0" stroke="#2E6B6E" stroke-opacity="0.38" stroke-width="1" stroke-linecap="round"/>
+            <!-- Mértola (east bank) -->
+            <g stroke="#9A5B18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path data-draw pathLength="1" d="M300 150 C 340 120 402 122 442 150"/>
+              <path pathLength="1" d="M302 149 Q 366 94 434 150" stroke-dasharray="2 5" stroke-opacity="0.7"/>
+              <path data-draw class="d-b" pathLength="1" d="M352 124 L352 100 L358 100 L358 94 L366 94 L366 100 L374 100 L374 94 L382 94 L382 100 L388 100 L388 124"/>
+              <path d="M314 150 l0 -10 l5 -5 l5 5 l0 10 M328 150 l0 -12 l5 -5 l5 5 l0 12 M400 150 l0 -11 l5 -5 l5 5 l0 11 M414 150 l0 -9 l5 -4 l5 4 l0 9" stroke-width="1.3"/>
+            </g>
+            <text x="368" y="174" text-anchor="middle" font-family="Jost,sans-serif" font-size="11" letter-spacing="3" fill="#2A211A">MÉRTOLA</text>
+            <!-- the Quinta (west bank / Além Rio) -->
+            <g stroke="#9A5B18" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path data-draw class="d-c" pathLength="1" d="M68 240 L68 216 C 68 206 75 201 84 201 C 93 201 100 206 100 216 L100 240"/>
+              <path data-draw class="d-c" pathLength="1" d="M88 240 L88 221 C 88 213 94 209 101 209 C 108 209 114 213 114 221 L114 240"/>
+            </g>
+            <circle cx="91" cy="240" r="4.2" fill="#B4532A"/>
+            <text x="58" y="262" font-family="Jost,sans-serif" font-size="12.5" fill="#2A211A" font-weight="600">A Quinta do Vau</text>
+            <text x="58" y="277" font-family="Jost,sans-serif" font-size="9.5" letter-spacing="2.5" fill="#5A4A3A">ALÉM RIO</text>
+            <g fill="#6B6337" fill-opacity="0.5"><circle cx="42" cy="206" r="2.4"/><circle cx="128" cy="214" r="2.4"/><circle cx="50" cy="292" r="2.4"/><circle cx="116" cy="296" r="2.4"/><circle cx="152" cy="276" r="2.4"/></g>
+            <path d="M102 236 C 142 228 172 240 196 254" stroke="#9A5B18" stroke-width="1.3" stroke-dasharray="1 5" stroke-linecap="round"/>
+            <path d="M188 252 l24 8 M192 246 l24 8" stroke="#9A5B18" stroke-width="1.4" stroke-linecap="round"/>
+            <text font-family="Jost,sans-serif" font-size="10" letter-spacing="3" fill="#2E6B6E" fill-opacity="0.8" transform="translate(252 118) rotate(64)">RIO GUADIANA</text>
+            <g transform="translate(416 46)" stroke="#9A5B18" stroke-width="1.3">
+              <path data-draw pathLength="1" d="M0 -15 L5 0 L0 15 L-5 0 Z"/>
+              <path d="M0 -15 L0 15 M-15 0 L15 0" stroke-opacity="0.35"/>
+              <text x="0" y="-19" text-anchor="middle" font-family="Jost,sans-serif" font-size="10" fill="#2A211A" stroke="none">N</text>
+            </g>
+          </svg>
+          <div class="map-consent__bar">
+            <div class="map-consent__meta">
+              <span class="map-coords">37.633° N · 7.665° W</span>
+              <span class="map-priv" data-ui="map.text">O mapa carrega ao clicar.</span>
+            </div>
+            <button class="btn btn-outline btn-sm" id="mapShow" data-ui="map.show">Mostrar mapa</button>
+          </div>
+        </div>
+      </div>
+      <div class="loc-info reveal d1">
+        <div class="loc-block">
+          <div class="label" data-cms="location.addressLabel">Morada</div>
+          <address>
+            <span data-cms="location.addressLine">Quinta do Vau, Além Rio</span><br>
+            <span data-cms="location.addressCity">7750-301 Mértola, Beja, Portugal</span>
+          </address>
+          <a class="map-open" href="https://www.openstreetmap.org/?mlat=37.633115&mlon=-7.664629#map=15/37.633115/-7.664629" target="_blank" rel="noopener noreferrer" data-ui="map.open">Abrir no OpenStreetMap →</a>
+        </div>
+        <div class="loc-block">
+          <div class="label" data-cms="location.phoneLabel">Telefone</div>
+          <a href="tel:+351965645540" data-cms="contact.phone">+351 965 645 540</a>
+        </div>
+        <div class="loc-block">
+          <div class="label" data-cms="location.emailLabel">Email</div>
+          <a href="mailto:quintadovau2014@hotmail.com" data-cms="contact.email">quintadovau2014@hotmail.com</a>
+        </div>
+        <div class="loc-block">
+          <div class="label" data-ui="dist.label">Distâncias</div>
+          <div class="dist-table" id="distTable"><!-- rendered from content.location.distances --></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ BOOK / CONTACT ============================ -->
+<section class="band sand" id="book">
+  <div class="wrap book-grid">
+    <div class="book-aside reveal">
+      <span class="eyebrow"><span class="num">09</span> <span data-cms="contact.bookingAside.eyebrow">Reservas</span></span>
+      <h2 class="h-lg" data-cms="contact.bookingAside.heading">Peça a sua estadia</h2>
+      <p class="lede" data-cms="contact.bookingAside.text">Envie-nos as datas e o quarto que prefere. Respondemos com disponibilidade e preço final — sem compromisso.</p>
+      <ul class="benefits">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-cms="contact.bookingAside.benefit1">Resposta em 24 horas</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-cms="contact.bookingAside.benefit2">Sem pagamento nesta fase</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-cms="contact.bookingAside.benefit3">Trato direto com a casa</span></li>
+      </ul>
+      <div class="book-contact">
+        <a href="tel:+351965645540"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2Z"/></svg><span data-cms="contact.phone">+351 965 645 540</span></a>
+        <a href="mailto:quintadovau2014@hotmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg><span data-cms="contact.email">quintadovau2014@hotmail.com</span></a>
+      </div>
+    </div>
+
+    <div class="form-card reveal d1">
+      <form id="bookForm" novalidate>
+        <input type="hidden" name="access_key" id="web3key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+        <input type="hidden" name="subject" value="Novo pedido de reserva — Quinta do Vau" />
+        <input type="hidden" name="from_name" value="Quinta do Vau · Website" />
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+        <div class="form-row">
+          <div class="field">
+            <label for="name" data-ui="form.name">Nome</label>
+            <input type="text" id="name" name="name" required autocomplete="name" data-ui-ph="form.namePh" placeholder="Maria Silva" />
+          </div>
+          <div class="field">
+            <label for="email" data-ui="form.email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" data-ui-ph="form.emailPh" placeholder="maria@email.com" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="checkin" data-ui="form.checkin">Check-in</label>
+            <input type="date" id="checkin" name="check_in" required />
+          </div>
+          <div class="field">
+            <label for="checkout" data-ui="form.checkout">Check-out</label>
+            <input type="date" id="checkout" name="check_out" required />
+          </div>
+        </div>
+
+        <p class="nights-note" id="nightsNote" hidden aria-live="polite"></p>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="guests" data-ui="form.guests">Hóspedes</label>
+            <select id="guests" name="guests">
+              <option value="1" data-ui="form.guests1">1 hóspede</option>
+              <option value="2" selected data-ui="form.guests2">2 hóspedes</option>
+              <option value="3" data-ui="form.guests3">3 hóspedes</option>
+              <option value="4" data-ui="form.guests4">4 hóspedes</option>
+              <option value="5" data-ui="form.guests5">5 hóspedes</option>
+              <option value="6" data-ui="form.guests6">6+ hóspedes</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="phone" data-ui="form.phone">Telefone (opcional)</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+351 …" />
+          </div>
+        </div>
+
+        <div class="field full">
+          <label for="room" data-ui="form.room">Quarto</label>
+          <select id="room" name="room"><option value="" data-ui="form.roomAny">Sem preferência</option></select>
+        </div>
+
+        <div class="field full">
+          <label for="message" data-ui="form.message">Mensagem</label>
+          <textarea id="message" name="message" data-ui-ph="form.messagePh" placeholder="Conte-nos sobre a sua viagem — datas especiais, necessidades, hora de chegada…"></textarea>
+        </div>
+
+        <label class="consent"><input type="checkbox" id="consent" required />
+          <span><span data-ui="form.consent">Concordo que os meus dados sejam usados para processar o meu pedido, conforme a </span><a href="#privacy" data-legal="privacy" data-ui="form.privacy">Política de Privacidade</a>.</span>
+        </label>
+
+        <div class="enquiry-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          <span data-ui="form.enquiryNote">Isto é um pedido não vinculativo — não é uma reserva confirmada.</span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" data-ui="form.submit">Enviar pedido de reserva</button>
+        <p class="form-foot" data-ui="form.note">Respondemos em 24 horas · Não é feito qualquer pagamento nesta fase</p>
+      </form>
+
+      <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+        <div class="fs-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h3 data-ui="success.title">Obrigado! O seu pedido foi enviado.</h3>
+        <p data-ui="success.text">Recebemos o seu pedido e entraremos em contacto nas próximas 24 horas para confirmar a disponibilidade e planear a sua estadia na Quinta do Vau.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="ill-divider reveal draw" style="margin-bottom:38px" aria-hidden="true">
+      <svg class="ill ill--soft" viewBox="0 0 120 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--olive)">
+        <path data-draw pathLength="1" d="M6 24 C 34 18 66 16 114 20"/>
+        <path data-draw class="d-b" pathLength="1" d="M30 20 C 26 10 36 8 42 12 C 40 18 34 21 30 20 Z"/>
+        <path data-draw class="d-b" pathLength="1" d="M46 25 C 44 35 54 37 60 33 C 58 27 50 24 46 25 Z"/>
+        <path data-draw class="d-c" pathLength="1" d="M62 19 C 58 9 68 7 74 11 C 72 17 66 20 62 19 Z"/>
+        <path data-draw class="d-c" pathLength="1" d="M78 24 C 76 34 86 36 92 32 C 90 26 82 23 78 24 Z"/>
+        <circle data-draw class="d-c" pathLength="1" cx="101" cy="16" r="4"/>
+        <circle data-draw class="d-c" pathLength="1" cx="109" cy="22" r="4"/>
+      </svg>
+    </div>
+    <div class="section-head center reveal">
+      <span class="eyebrow centered"><span data-ui="faq.eyebrow">Perguntas frequentes</span></span>
+      <h2 class="h-lg" data-ui="faq.heading">Antes de reservar</h2>
+    </div>
+    <div class="faq-wrap" id="faqList"><!-- rendered from content.faq --></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Quinta do Vau">
+          <span class="brand__mark" style="color:var(--ochre)" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M6 34V16c0-5 3.4-8 8-8s8 3 8 8v18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 34V19c0-4.4 3-7 7-7s7 2.6 7 7v15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand__name">Quinta do Vau<small>Mértola · Alentejo</small></span>
+        </a>
+        <p data-cms="footer.tagline">Alojamento local em Mértola, de frente para o castelo e o rio Guadiana.</p>
+        <p class="lic" data-cms="footer.license">Licença n.º 5031/RNET</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/quintadovau/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l.5-3H14V4.2c0-.9.3-1.5 1.6-1.5H17V.1C16.7 0 15.8 0 14.7 0 12.3 0 11 1.4 11 4v2H8v3h3v9h3V9Z"/></svg></a>
+          <a href="mailto:quintadovau2014@hotmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 data-ui="footer.explore">Explorar</h4>
+        <ul>
+          <li><a href="#story" data-ui="nav.story">A Quinta</a></li>
+          <li><a href="#rooms" data-ui="nav.rooms">Quartos</a></li>
+          <li><a href="#breakfast" data-ui="nav.breakfast">Mesa</a></li>
+          <li><a href="#gallery" data-ui="nav.gallery">Galeria</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 data-ui="footer.visit">Visitar</h4>
+        <ul>
+          <li><a href="#explore" data-ui="nav.explore">Mértola</a></li>
+          <li><a href="#availability" data-ui="nav.avail">Disponibilidade</a></li>
+          <li><a href="#location" data-ui="nav.location">Onde estamos</a></li>
+          <li><a href="#faq" data-ui="faq.short">FAQ</a></li>
+          <li><a href="#book" data-ui="nav.book">Reservar</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 data-ui="footer.contact">Contacto</h4>
+        <ul>
+          <li><a href="tel:+351965645540" data-cms="contact.phone">+351 965 645 540</a></li>
+          <li><a href="mailto:quintadovau2014@hotmail.com" data-cms="contact.email">quintadovau2014@hotmail.com</a></li>
+          <li><a href="#privacy" data-legal="privacy" data-ui="legal.viewPrivacy">Política de Privacidade</a></li>
+          <li><a href="#impressum" data-legal="impressum" data-ui="legal.viewImpressum">Aviso Legal</a></li>
+        </ul>
+      </div>
+    </div>
+    <svg class="ill ill-skyline reveal draw" viewBox="0 0 680 130" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#8f7d68;width:min(520px,80%);margin:44px auto 8px;opacity:.7">
+      <path data-draw pathLength="1" d="M2 101 C 70 99 120 93 168 79 C 210 65 252 53 300 51 L346 51 C 442 63 560 85 678 92"/>
+      <path data-draw class="d-b" pathLength="1" d="M300 51 L300 31 L307 31 L307 25 L316 25 L316 31 L325 31 L325 25 L334 25 L334 31 L342 31 L342 51"/>
+      <path data-draw class="d-b" pathLength="1" d="M266 53 L266 33 L278 33 L278 53 M264 33 L272 22 L281 33 M272 22 L272 15"/>
+      <path data-draw class="d-c" pathLength="1" d="M356 55 l12 0 l0 7 l13 0 l0 6 l12 0 l0 7 l15 0 l0 7 l14 0 l0 7 l18 0"/>
+      <path data-draw class="d-c" pathLength="1" d="M2 115 C 120 109 240 121 360 115 C 480 109 600 119 678 115"/>
+      <path data-draw class="d-c" pathLength="1" d="M2 123 C 140 119 260 127 400 121 C 520 117 620 124 678 121"/>
+    </svg>
+    <div class="footer__bottom">
+      <span class="copy" id="footerCopy">© 2026 Quinta do Vau · Mértola</span>
+      <div class="footer__legal">
+        <a href="#impressum" data-legal="impressum" data-ui="legal.viewImpressum">Aviso Legal</a>
+        <a href="#privacy" data-legal="privacy" data-ui="legal.viewPrivacy">Política de Privacidade</a>
+      </div>
+    </div>
+  </div>
+  <div class="credit">
+    Website by <a href="https://instagram.com/projectomega.ul" target="_blank" rel="noopener noreferrer">Project Omega</a> · <a href="mailto:projectomegaul@gmail.com">projectomegaul@gmail.com</a>
+  </div>
+</footer>
+
+<!-- floating booking access (appears on scroll, hides inside the booking section) -->
+<a class="fab-book" id="fabBook" href="#book" aria-label="Ir para reservas">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4.5" width="18" height="17" rx="2"/><path d="M3 9h18M8 2.5v4M16 2.5v4"/></svg>
+  <span data-ui="nav.book">Reservar</span>
+</a>
+
+<!-- ============================ GALLERY LIGHTBOX ============================ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeria" aria-hidden="true">
+  <span class="lightbox__count" id="lbCount" aria-hidden="true"></span>
+  <button class="lightbox__close" id="lbClose" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="lightbox__nav lightbox__prev" id="lbPrev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="lightbox__nav lightbox__next" id="lbNext" aria-label="Seguinte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+  <figure><img id="lbImg" src="" alt="" /><figcaption id="lbCap"></figcaption></figure>
+</div>
+
+<!-- ============================ LEGAL OVERLAY ============================ -->
+<div class="legal-overlay" id="legalOverlay" role="dialog" aria-modal="true" aria-labelledby="legalTitle" aria-hidden="true">
+  <div class="legal-panel">
+    <div class="legal-panel__head">
+      <button class="legal-close" id="legalClose2" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="legal-body" id="legalBody"></div>
+    <div style="padding:0 clamp(24px,4vw,52px) 32px">
+      <button class="btn btn-outline" id="legalClose1" data-ui="legal.close">Fechar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Offline fallback data (loads via <script src>, which file:// allows; fetch() of JSON does not).
+     The deployed site fetches the live /data JSON, so this is only used for local double-click preview. -->
+<script src="data/fallback.js"></script>
+<script>
+(function(){
+  "use strict";
+  /* ============================================================
+     QUINTA DO VAU — bilingual engine (reuses the proven Project Omega architecture)
+     PRIMARY = pt (Português) · SECOND = en (English)
+     Every CMS text value is an object { pt, en }; L() resolves to the active language.
+     Media / prices / numbers are shared single values.
+     ============================================================ */
+  var PRIMARY="pt", SECOND="en", LANGS=["pt","en"], STORAGE_KEY="quintadovau_lang";
+  var activeLang=PRIMARY, firstRender=true, reduce=false;
+  try{ reduce=window.matchMedia("(prefers-reduced-motion:reduce)").matches; }catch(e){}
+
+  function L(v){
+    if(v && typeof v==="object" && !Array.isArray(v)){
+      return v[activeLang]!=null ? v[activeLang] : (v[PRIMARY]!=null ? v[PRIMARY] : "");
+    }
+    return v==null ? "" : v;
+  }
+  function detectLang(){
+    try{ var q=new URLSearchParams(location.search).get("lang"); if(q && LANGS.indexOf(q)!==-1){ return q; } }catch(e){}
+    try{ var s=localStorage.getItem(STORAGE_KEY); if(s && LANGS.indexOf(s)!==-1){ return s; } }catch(e){}
+    try{ var n=(navigator.language||"").slice(0,2).toLowerCase(); if(LANGS.indexOf(n)!==-1){ return n; } }catch(e){}
+    return PRIMARY;
+  }
+  activeLang=detectLang();
+
+  function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+  /* ---------- UI chrome dictionary (fixed interface strings, bilingual) ---------- */
+  var UI={
+    "skip":{pt:"Saltar para o conteúdo",en:"Skip to content"},
+    "nav.story":{pt:"A Quinta",en:"The Quinta"},
+    "nav.rooms":{pt:"Quartos",en:"Rooms"},
+    "nav.breakfast":{pt:"Mesa",en:"Table"},
+    "nav.explore":{pt:"Mértola",en:"Mértola"},
+    "nav.gallery":{pt:"Galeria",en:"Gallery"},
+    "nav.location":{pt:"Onde estamos",en:"Find us"},
+    "nav.book":{pt:"Reservar",en:"Book"},
+    "map.title":{pt:"Ver no mapa",en:"See us on the map"},
+    "map.text":{pt:"O mapa só carrega do OpenStreetMap quando o pedir — a sua visita fica privada até lá.",en:"The map loads from OpenStreetMap only when you ask — your visit stays private until then."},
+    "map.show":{pt:"Mostrar mapa",en:"Show map"},
+    "map.open":{pt:"Abrir no OpenStreetMap →",en:"Open in OpenStreetMap →"},
+    "dist.label":{pt:"Distâncias",en:"Distances"},
+    "form.name":{pt:"Nome",en:"Full name"},
+    "form.namePh":{pt:"Maria Silva",en:"Maria Silva"},
+    "form.email":{pt:"Email",en:"Email"},
+    "form.emailPh":{pt:"maria@email.com",en:"you@email.com"},
+    "form.phone":{pt:"Telefone (opcional)",en:"Phone (optional)"},
+    "form.checkin":{pt:"Check-in",en:"Check-in"},
+    "form.checkout":{pt:"Check-out",en:"Check-out"},
+    "form.guests":{pt:"Hóspedes",en:"Guests"},
+    "form.guests1":{pt:"1 hóspede",en:"1 guest"},
+    "form.guests2":{pt:"2 hóspedes",en:"2 guests"},
+    "form.guests3":{pt:"3 hóspedes",en:"3 guests"},
+    "form.guests4":{pt:"4 hóspedes",en:"4 guests"},
+    "form.guests5":{pt:"5 hóspedes",en:"5 guests"},
+    "form.guests6":{pt:"6+ hóspedes",en:"6+ guests"},
+    "form.room":{pt:"Quarto",en:"Room"},
+    "form.roomAny":{pt:"Sem preferência",en:"No preference"},
+    "form.message":{pt:"Mensagem",en:"Message"},
+    "form.messagePh":{pt:"Conte-nos sobre a sua viagem — datas especiais, necessidades, hora de chegada…",en:"Tell us about your trip — special dates, needs, arrival time…"},
+    "form.consent":{pt:"Concordo que os meus dados sejam usados para processar o meu pedido, conforme a ",en:"I agree that my data may be used to process my enquiry, as described in the "},
+    "form.privacy":{pt:"Política de Privacidade",en:"Privacy Policy"},
+    "form.enquiryNote":{pt:"Isto é um pedido não vinculativo — não é uma reserva confirmada.",en:"This is a non-binding enquiry — not a confirmed booking."},
+    "form.submit":{pt:"Enviar pedido de reserva",en:"Send booking request"},
+    "form.sending":{pt:"A enviar…",en:"Sending…"},
+    "form.note":{pt:"Respondemos em 24 horas · Não é feito qualquer pagamento nesta fase",en:"We reply within 24 hours · No payment is taken at this step"},
+    "success.title":{pt:"Obrigado! O seu pedido foi enviado.",en:"Thank you! Your request is on its way."},
+    "success.text":{pt:"Recebemos o seu pedido e entraremos em contacto nas próximas 24 horas para confirmar a disponibilidade e planear a sua estadia na Quinta do Vau.",en:"We've received your enquiry and will be in touch within 24 hours to confirm availability and plan your stay at Quinta do Vau."},
+    "faq.eyebrow":{pt:"Perguntas frequentes",en:"Frequently asked"},
+    "faq.heading":{pt:"Antes de reservar",en:"Before you book"},
+    "faq.short":{pt:"FAQ",en:"FAQ"},
+    "footer.explore":{pt:"Explorar",en:"Explore"},
+    "footer.visit":{pt:"Visitar",en:"Visit"},
+    "footer.contact":{pt:"Contacto",en:"Contact"},
+    "legal.viewImpressum":{pt:"Aviso Legal",en:"Legal Notice"},
+    "legal.viewPrivacy":{pt:"Política de Privacidade",en:"Privacy Policy"},
+    "legal.close":{pt:"Fechar",en:"Close"},
+    "card.details":{pt:"Ver detalhes",en:"View details"},
+    "card.request":{pt:"Pedir este quarto",en:"Request this room"},
+    "legal.representedBy":{pt:"Representada por:",en:"Represented by:"},
+    "legal.contact":{pt:"Contacto",en:"Contact"},
+    "legal.phone":{pt:"Telefone",en:"Phone"},
+    "legal.email":{pt:"Email",en:"Email"},
+    "legal.tax":{pt:"Identificação fiscal & registo",en:"Tax & registration"},
+    "legal.vat":{pt:"NIF",en:"Tax ID (NIF)"},
+    "legal.register":{pt:"Registo",en:"Register"},
+    "legal.tourismReg":{pt:"Registo de turismo",en:"Tourism register"},
+    "legal.responsible":{pt:"Responsável pelo conteúdo",en:"Responsible for content"},
+    "legal.responsibleNote":{pt:"A entidade acima indicada é responsável pelo conteúdo deste sítio.",en:"The operator named above is responsible for this website's content."},
+    "legal.dispute":{pt:"Resolução de litígios de consumo",en:"Consumer dispute resolution"},
+    "legal.liability":{pt:"Responsabilidade & direitos de autor",en:"Liability & copyright"},
+    "nav.avail":{pt:"Disponibilidade",en:"Availability"},
+    "rooms.seeAvail":{pt:"Ver disponibilidade",en:"Check availability"},
+    "avail.eyebrow":{pt:"Disponibilidade",en:"Availability"},
+    "avail.heading":{pt:"Quartos livres, noite a noite",en:"Free rooms, night by night"},
+    "avail.lede":{pt:"Escolha uma noite nos próximos catorze dias e veja que quartos estão livres — num clique, o pedido de reserva fica preparado.",en:"Pick a night within the next fourteen days and see which rooms are free — one click and your booking request is ready."},
+    "avail.clock":{pt:"Agora em Mértola",en:"Right now in Mértola"},
+    "avail.sunset":{pt:"pôr do sol às",en:"sunset at"},
+    "avail.legendFree":{pt:"Disponível",en:"Available"},
+    "avail.legendLow":{pt:"Últimos quartos",en:"Last rooms"},
+    "avail.legendFull":{pt:"Completo",en:"Fully booked"},
+    "avail.demo":{pt:"Demonstração",en:"Demo"},
+    "avail.demoNote":{pt:"Módulo em demonstração, com dados ilustrativos — a disponibilidade real é sempre confirmada por pedido, sem compromisso.",en:"Demo module with illustrative data — real availability is always confirmed by enquiry, with no obligation."},
+    "avail.today":{pt:"Hoje",en:"Today"},
+    "avail.free":{pt:"livres",en:"free"},
+    "avail.free1":{pt:"livre",en:"free"},
+    "avail.full":{pt:"Completo",en:"Full"},
+    "avail.roomsFree":{pt:"quartos disponíveis",en:"rooms available"},
+    "avail.roomFree1":{pt:"quarto disponível",en:"room available"},
+    "avail.book":{pt:"Reservar esta noite",en:"Book this night"},
+    "avail.none":{pt:"Sem disponibilidade nos próximos catorze dias — fale connosco.",en:"No availability in the next fourteen days — talk to us."},
+    "avail.aria":{pt:"Calendário de disponibilidade (demonstração)",en:"Availability calendar (demo)"},
+    "form.night":{pt:"noite",en:"night"},
+    "form.nights":{pt:"noites",en:"nights"}
+  };
+  function t(key){ var o=UI[key]; return o ? (o[activeLang]!=null?o[activeLang]:o[PRIMARY]) : key; }
+  function applyUI(){
+    document.querySelectorAll("[data-ui]").forEach(function(el){ el.textContent=t(el.getAttribute("data-ui")); });
+    document.querySelectorAll("[data-ui-ph]").forEach(function(el){ el.setAttribute("placeholder", t(el.getAttribute("data-ui-ph"))); });
+    document.querySelectorAll("[data-ui-aria]").forEach(function(el){ el.setAttribute("aria-label", t(el.getAttribute("data-ui-aria"))); });
+  }
+
+  /* icon library — CMS facility icons */
+  var ICONS={
+    pool:'<path d="M2 16c2 0 2 1.5 4 1.5S8 16 10 16s2 1.5 4 1.5S16 16 18 16s2 1.5 4 1.5M2 20c2 0 2 1.5 4 1.5S8 20 10 20M7 14V5a2 2 0 0 1 4 0M11 9h4"/>',
+    view:'<path d="M2 20l6-8 4 5 3-4 7 7M2 20h20M7 7.5A1.5 1.5 0 1 0 7 4.5a1.5 1.5 0 0 0 0 3Z"/>',
+    wifi:'<path d="M5 12.5a10 10 0 0 1 14 0M8 16a5 5 0 0 1 8 0M12 19.5h.01"/>',
+    ac:'<path d="M4 6h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1ZM7 16v1M12 16v2M17 16v1M6 9h.01M9 9h6"/>',
+    fireplace:'<path d="M5 22V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v18M9 22v-5a3 3 0 0 1 6 0v5M12 8c1.5 1 2 2.2 1 3.5"/>',
+    parking:'<path d="M5 21V3h7a5 5 0 0 1 0 10H9M9 3v18"/>',
+    breakfast:'<path d="M3 11h18M5 11V7a2 2 0 0 1 2-2h2M4 11l1 9h14l1-9M16 5h1a2 2 0 0 1 2 2v4"/>',
+    bath:'<path d="M4 12V6a2 2 0 0 1 4 0M3 12h18v3a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4v-3ZM6 19l-1 2M18 19l1 2"/>',
+    heart:'<path d="M12 21C7 17 4 14 4 10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3 7-8 11Z"/>'
+  };
+  var DEFAULT_ICON=ICONS.heart;
+  var ar6='<div class="ph" aria-hidden="true"></div>';
+
+  /* offline safety-net (English/PT bilingual; used only when /data can't be fetched) */
+  var FALLBACK={
+    rooms:[
+      {name:{pt:"Duplo Deluxe · Vista Castelo & Rio",en:"Deluxe Double · Castle & River View"},badge:{pt:"A nossa vista",en:"Our finest view"},size:"12 m²",image:"media/room-castelo-rio.webp",desc:{pt:"Cama de casal, ar condicionado e casa de banho privativa — e o castelo de Mértola do outro lado da janela.",en:"A double bed, air conditioning and a private bathroom — with Mértola castle on the far side of the window."},chips:[{pt:"Cama de casal",en:"Double bed"},{pt:"Vista castelo",en:"Castle view"}]},
+      {name:{pt:"Duplo Deluxe com Varanda",en:"Deluxe Double with Balcony"},badge:{pt:"Varanda",en:"Balcony"},size:"",image:"media/room-varanda.jpg",desc:{pt:"Cama king-size e varanda virada para o jardim, a piscina e o rio.",en:"A king-size bed and a balcony facing the garden, the pool and the river."},chips:[{pt:"Varanda privativa",en:"Private balcony"},{pt:"Vista rio",en:"River view"}]},
+      {name:{pt:"Duplo Deluxe com Banheira",en:"Deluxe Double with Bathtub"},badge:{pt:"Banheira",en:"Soaking tub"},size:"22 m²",image:"media/room-banheira.jpg",desc:{pt:"22 m², cama king-size e banheira para um fim de tarde sem pressa.",en:"22 m², a king-size bed and a bathtub for an unhurried end to the day."},chips:[{pt:"22 m²",en:"22 m²"},{pt:"Banheira",en:"Bathtub"}]}
+    ],
+    facilities:[
+      {icon:"pool",title:{pt:"Piscina exterior",en:"Outdoor pool"},desc:{pt:"Piscina ao ar livre debruçada sobre o vale.",en:"An open-air pool set above the valley."}},
+      {icon:"view",title:{pt:"Vista sobre Mértola",en:"View over Mértola"},desc:{pt:"A melhor vista sobre a vila, o castelo e o rio.",en:"The finest view over the town, castle and river."}},
+      {icon:"breakfast",title:{pt:"Pequeno-almoço com vista",en:"Breakfast with a view"},desc:{pt:"Servido à mesa, com o castelo em fundo.",en:"Served at the table, with the castle behind."}}
+    ]
+  };
+  var FAQ_FALLBACK=[
+    {q:{pt:"A que horas são o check-in e o check-out?",en:"What are the check-in and check-out times?"},a:{pt:"Check-in a partir das 15h00, check-out até às 11h00.",en:"Check-in from 3:00 pm, check-out by 11:00 am."}}
+  ];
+
+  var DATA={content:null,rooms:null,facilities:null};
+  var OFF=(typeof window!=="undefined" && window.__QDV_DATA__) ? window.__QDV_DATA__ : {}; /* offline fallback (file://) */
+  var IS_FILE=(location.protocol==="file:"); /* opened by double-click → fetch of local JSON is CORS-blocked, use OFF directly */
+
+  function loadFile(file){
+    if(IS_FILE){ return Promise.resolve(OFF.content || null); }
+    return fetch(file,{cache:"no-store"}).then(function(r){ return r.ok?r.json():null; })
+      .then(function(d){ return d || OFF.content || null; })
+      .catch(function(){ return OFF.content || null; });
+  }
+  function loadSection(file,key){
+    var off=(OFF[key] && OFF[key].length) ? OFF[key] : FALLBACK[key];
+    if(IS_FILE){ return Promise.resolve(off); }
+    return fetch(file,{cache:"no-store"})
+      .then(function(r){ if(!r.ok){ throw new Error(r.status); } return r.json(); })
+      .then(function(d){ return (d && d[key] && d[key].length) ? d[key] : off; })
+      .catch(function(){ return off; });
+  }
+
+  /* reveal-on-scroll observer */
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("is-visible"); io.unobserve(en.target); } });
+  },{threshold:0.01, rootMargin:"0px 0px 14% 0px"}); /* reveal as soon as it enters from the bottom — not at mid-screen */
+  function observe(el){ io.observe(el); }
+  function revealNow(el){ if(firstRender){ observe(el); } else { el.classList.add("is-visible"); } }
+  document.querySelectorAll(".reveal").forEach(observe);
+
+  /* ---------- SITE TEXTS & IMAGES ---------- */
+  function applyContent(c){
+    if(!c){ return; }
+    function val(path){ var p=path.split("."),v=c,i; for(i=0;i<p.length;i++){ if(v==null){ return undefined; } v=v[p[i]]; } return v; }
+    document.querySelectorAll("[data-cms]").forEach(function(el){
+      var v=L(val(el.getAttribute("data-cms")));
+      if(v!=null && String(v).trim()!==""){ el.textContent=v; }
+    });
+    document.querySelectorAll("[data-cms-src]").forEach(function(el){
+      var v=val(el.getAttribute("data-cms-src"));
+      if(v!=null && String(v).trim()!==""){ el.setAttribute("src", v); }
+    });
+    var phone=val("contact.phone"), email=val("contact.email");
+    if(phone){ document.querySelectorAll("a[href^='tel:']").forEach(function(a){ a.setAttribute("href","tel:"+String(phone).replace(/\s+/g,"")); }); }
+    if(email){ document.querySelectorAll("a[href^='mailto:']").forEach(function(a){ if(a.getAttribute("href").indexOf("projectomega")===-1){ a.setAttribute("href","mailto:"+String(email).trim()); } }); }
+    var w3=val("forms.web3formsKey"), keyEl=document.getElementById("web3key");
+    if(w3 && keyEl && String(w3).trim()!==""){ keyEl.value=String(w3).trim(); }
+    renderDistances(val("location.distances"));
+  }
+
+  /* ---------- DISTANCES ---------- */
+  function renderDistances(items){
+    var box=document.getElementById("distTable");
+    if(!box || !items || !items.length){ return; }
+    box.innerHTML="";
+    items.forEach(function(d){
+      var row=document.createElement("div");
+      row.className="dist-row";
+      row.innerHTML='<span class="place">'+esc(L(d.place))+'</span><span class="dist">'+esc(L(d.dist))+'</span>';
+      box.appendChild(row);
+    });
+  }
+
+  /* ---------- FAQ ---------- */
+  function renderFaq(items){
+    var list=document.getElementById("faqList");
+    if(!list){ return; }
+    list.innerHTML="";
+    items.forEach(function(f){
+      var item=document.createElement("div"); item.className="faq__item reveal";
+      item.innerHTML='<button class="faq__q" type="button" aria-expanded="false"><span>'+esc(L(f.q))+'</span>'+
+        '<span class="ix" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span></button>'+
+        '<div class="faq__a"><div class="faq__a-inner">'+esc(L(f.a))+'</div></div>';
+      var btn=item.querySelector(".faq__q"), ans=item.querySelector(".faq__a");
+      btn.addEventListener("click",function(){
+        var isOpen=item.classList.contains("open");
+        list.querySelectorAll(".faq__item.open").forEach(function(o){ if(o!==item){ o.classList.remove("open"); o.querySelector(".faq__a").style.maxHeight="0px"; o.querySelector(".faq__q").setAttribute("aria-expanded","false"); } });
+        if(isOpen){ item.classList.remove("open"); ans.style.maxHeight="0px"; btn.setAttribute("aria-expanded","false"); }
+        else { item.classList.add("open"); ans.style.maxHeight=ans.scrollHeight+"px"; btn.setAttribute("aria-expanded","true"); }
+      });
+      list.appendChild(item); revealNow(item);
+    });
+  }
+
+  /* ---------- ROOMS ---------- */
+  function renderRooms(rooms){
+    var grid=document.getElementById("roomGrid"), sel=document.getElementById("room");
+    if(!grid){ return; }
+    grid.innerHTML="";
+    if(sel){ sel.innerHTML='<option value="">'+esc(t("form.roomAny"))+'</option>'; }
+    rooms.forEach(function(c,i){
+      var name=L(c.name), badge=L(c.badge), desc=L(c.desc), size=c.size||"";
+      var chips=(c.chips||[]).map(function(ch){ return '<span class="chip">'+esc(L(ch))+'</span>'; }).join('');
+      var el=document.createElement("article");
+      el.className="room reveal d"+((i%3)+1);
+      el.innerHTML='<a class="room__hit" href="#book" data-room="'+esc(name)+'" aria-label="'+esc(t("card.request"))+' — '+esc(name)+'"></a>'+
+        '<div class="room__img">'+
+          (badge?'<span class="room__badge">'+esc(badge)+'</span>':'')+
+          (size?'<span class="room__size">'+esc(size)+'</span>':'')+
+          '<img src="'+esc(c.image)+'" alt="'+esc(name)+' — Quinta do Vau, Mértola" loading="lazy" onerror="this.style.display=\'none\'" /></div>'+
+        '<div class="room__body"><h3>'+esc(name)+'</h3><p>'+esc(desc)+'</p>'+
+          '<div class="chips">'+chips+'</div>'+
+          '<div class="room__foot"><span class="link-arrow" aria-hidden="true">'+esc(t("card.request"))+' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>'+
+        '</div>';
+      grid.appendChild(el); revealNow(el);
+      el.querySelector(".room__hit").addEventListener("click",function(){ if(sel){ sel.value=name; } });
+      if(sel){ var opt=document.createElement("option"); opt.value=name; opt.textContent=name; sel.appendChild(opt); }
+    });
+  }
+
+  /* ---------- FACILITIES ---------- */
+  function renderFacilities(facilities){
+    var fg=document.getElementById("facilityGrid");
+    if(!fg){ return; }
+    fg.innerHTML="";
+    facilities.forEach(function(f,i){
+      var el=document.createElement("div"); el.className="facility reveal d"+((i%3)+1);
+      var icon=ICONS[f.icon]||DEFAULT_ICON;
+      el.innerHTML='<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+icon+'</svg></span>'+
+        '<h3>'+esc(L(f.title))+'</h3><p>'+esc(L(f.desc))+'</p>';
+      fg.appendChild(el); revealNow(el);
+    });
+  }
+
+  /* ---------- TICKER (editorial procession, bilingual, CSS-driven loop) ---------- */
+  var TICKER=[
+    {pt:"Rio Guadiana",en:"River Guadiana"},
+    {pt:"A melhor vista sobre Mértola",en:"The finest view over Mértola"},
+    {pt:"Castelo & vila-museu",en:"Castle & museum-town"},
+    {pt:"Piscina sobre o vale",en:"A pool above the valley"},
+    {pt:"Noites Dark Sky Alqueva",en:"Alqueva Dark Sky nights"},
+    {pt:"Pequeno-almoço com o castelo em frente",en:"Breakfast facing the castle"},
+    {pt:"Além Rio · Alentejo",en:"Além Rio · Alentejo"}
+  ];
+  function renderTicker(){
+    var track=document.getElementById("tickerTrack");
+    if(!track){ return; }
+    var sep='<svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l1.8 4.2L12 6 7.8 7.8 6 12 4.2 7.8 0 6l4.2-1.8Z"/></svg>';
+    var half='<div class="ticker__half">'+TICKER.map(function(w){ return '<span class="ticker__item">'+esc(L(w))+' '+sep+'</span>'; }).join('')+'</div>';
+    track.innerHTML=half+half;
+  }
+
+  /* ---------- AVAILABILITY BOARD (demonstration module) ----------
+     Deterministic pseudo-availability seeded from the date, so the board is
+     stable across reloads and changes day by day — but it is DEMO data only:
+     clearly labelled on the page, never sent anywhere, never binding. */
+  var availSel=null, availClockTimer=null;
+  function hashStr(s){
+    var h=5381,i;
+    for(i=0;i<s.length;i++){ h=((h<<5)+h+s.charCodeAt(i))|0; }
+    /* avalanche finisher — without it, near-identical seeds cluster */
+    h^=h>>>16; h=Math.imul(h,2246822507); h^=h>>>13; h=Math.imul(h,3266489909); h^=h>>>16;
+    return h>>>0;
+  }
+  function roomFree(iso,ri,d){
+    var day=d.getDay();
+    var busy=(day===5||day===6)?0.62:(day===0?0.45:0.34); /* weekends fill first */
+    return (hashStr(iso+"#"+ri)%1000)/1000>=busy;
+  }
+  function availRooms(){ return (DATA.rooms&&DATA.rooms.length)?DATA.rooms:FALLBACK.rooms; }
+  function buildDays(){
+    var out=[],base=new Date(); base.setHours(12,0,0,0);
+    for(var i=0;i<14;i++){
+      var d=new Date(base); d.setDate(base.getDate()+i);
+      var iso=isod(d), free=[];
+      availRooms().forEach(function(r,ri){ if(roomFree(iso,ri,d)){ free.push(ri); } });
+      out.push({d:d,iso:iso,free:free});
+    }
+    return out;
+  }
+  function availLocale(){ return activeLang==="en"?"en-GB":"pt-PT"; }
+  function renderAvailability(keepFocus){
+    var strip=document.getElementById("dayStrip");
+    if(!strip){ return; }
+    var days=buildDays(), total=availRooms().length, todayIso=days[0].iso;
+    if(availSel && !days.some(function(x){ return x.iso===availSel && x.free.length; })){ availSel=null; }
+    if(!availSel){ for(var i=0;i<days.length;i++){ if(days[i].free.length){ availSel=days[i].iso; break; } } }
+    var wdF,moF,longF;
+    try{
+      wdF=new Intl.DateTimeFormat(availLocale(),{weekday:"short"});
+      moF=new Intl.DateTimeFormat(availLocale(),{month:"short"});
+      longF=new Intl.DateTimeFormat(availLocale(),{weekday:"long",day:"numeric",month:"long"});
+    }catch(e){ return; }
+    strip.innerHTML="";
+    days.forEach(function(x){
+      var n=x.free.length;
+      var countText=n===0?t("avail.full"):(n+" "+(n===1?t("avail.free1"):t("avail.free")));
+      var b=document.createElement("button");
+      b.type="button";
+      b.className="day"+(n===0?" is-full":(n<=2?" is-low":""))+(x.iso===todayIso?" is-today":"");
+      if(x.iso===todayIso){ b.setAttribute("data-today",t("avail.today")); }
+      b.setAttribute("aria-pressed",x.iso===availSel?"true":"false");
+      b.setAttribute("aria-label",longF.format(x.d)+" — "+countText);
+      b.innerHTML='<span class="day__wd">'+esc(wdF.format(x.d).replace(/\./g,""))+'</span>'+
+        '<span class="day__num">'+x.d.getDate()+'</span>'+
+        '<span class="day__mo">'+esc(moF.format(x.d).replace(/\./g,""))+'</span>'+
+        '<span class="day__meter"><i style="--p:'+Math.round(n/total*100)+'%"></i></span>'+
+        '<span class="day__count">'+esc(countText)+'</span>';
+      if(n===0){ b.disabled=true; }
+      else{ b.addEventListener("click",function(){ availSel=x.iso; renderAvailability(true); }); }
+      strip.appendChild(b);
+    });
+    if(keepFocus){ var pb=strip.querySelector('.day[aria-pressed="true"]'); if(pb){ try{ pb.focus({preventScroll:true}); }catch(e){ pb.focus(); } } }
+    renderAvailSummary(days);
+    startAvailClock();
+  }
+  function renderAvailSummary(days){
+    var box=document.getElementById("availSum");
+    if(!box){ return; }
+    var rooms=availRooms(), sel=null;
+    days.forEach(function(x){ if(x.iso===availSel){ sel=x; } });
+    if(!sel){ box.innerHTML='<p class="avail-empty">'+esc(t("avail.none"))+'</p>'; return; }
+    var longF=new Intl.DateTimeFormat(availLocale(),{weekday:"long",day:"numeric",month:"long"});
+    var n=sel.free.length;
+    var chips=sel.free.map(function(ri){
+      var nm=L(rooms[ri].name);
+      return '<button type="button" class="avail-chip" data-ri="'+ri+'" aria-label="'+esc(t("card.request"))+' — '+esc(nm)+'">'+esc(nm)+'</button>';
+    }).join('');
+    box.innerHTML='<div class="avail-sum__head"><b>'+esc(longF.format(sel.d))+'</b>'+
+      '<span>'+n+' '+esc(n===1?t("avail.roomFree1"):t("avail.roomsFree"))+'</span></div>'+
+      '<div class="avail-chips">'+chips+'</div>'+
+      '<button type="button" class="btn btn-primary btn-sm" id="availBook">'+esc(t("avail.book"))+'</button>';
+    box.querySelectorAll(".avail-chip").forEach(function(ch){
+      ch.addEventListener("click",function(){ goBook(sel.iso, L(rooms[parseInt(ch.getAttribute("data-ri"),10)].name)); });
+    });
+    var bb=document.getElementById("availBook");
+    if(bb){ bb.addEventListener("click",function(){ goBook(sel.iso,null); }); }
+  }
+  /* prefill the enquiry form from the board and travel there */
+  function goBook(iso,roomName){
+    var ci=document.getElementById("checkin"), co=document.getElementById("checkout");
+    if(ci){ ci.value=iso; try{ ci.dispatchEvent(new Event("change")); }catch(e){} }
+    if(co){
+      var d=new Date(iso+"T12:00:00"); d.setDate(d.getDate()+1);
+      if(!co.value || co.value<=iso){ co.value=isod(d); }
+    }
+    if(roomName){ var sel=document.getElementById("room"); if(sel){ sel.value=roomName; } }
+    updateNights();
+    var bk=document.getElementById("book");
+    if(bk){ bk.scrollIntoView(reduce?{block:"start"}:{behavior:"smooth",block:"start"}); }
+    var card=document.querySelector(".form-card");
+    if(card && !reduce){ card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash"); }
+  }
+  /* Mértola local clock + computed sunset (Almanac method — no network, no API) */
+  function sunsetUTC(dateObj,lat,lng){
+    var rad=Math.PI/180;
+    var d0=Date.UTC(dateObj.getUTCFullYear(),0,0);
+    var doy=Math.floor((Date.UTC(dateObj.getUTCFullYear(),dateObj.getUTCMonth(),dateObj.getUTCDate())-d0)/864e5);
+    var lngHour=lng/15;
+    var tt=doy+((18-lngHour)/24);
+    var M=(0.9856*tt)-3.289;
+    var Ls=M+(1.916*Math.sin(M*rad))+(0.020*Math.sin(2*M*rad))+282.634; Ls=(Ls%360+360)%360;
+    var RA=Math.atan(0.91764*Math.tan(Ls*rad))/rad; RA=(RA%360+360)%360;
+    RA=RA+((Math.floor(Ls/90)*90)-(Math.floor(RA/90)*90)); RA/=15;
+    var sinDec=0.39782*Math.sin(Ls*rad), cosDec=Math.cos(Math.asin(sinDec));
+    var cosH=(Math.cos(90.833*rad)-(sinDec*Math.sin(lat*rad)))/(cosDec*Math.cos(lat*rad));
+    if(cosH<-1||cosH>1){ return null; }
+    var H=(Math.acos(cosH)/rad)/15;
+    var T=H+RA-(0.06571*tt)-6.622;
+    var UT=((T-lngHour)%24+24)%24;
+    return new Date(Date.UTC(dateObj.getUTCFullYear(),dateObj.getUTCMonth(),dateObj.getUTCDate())+UT*3600000);
+  }
+  function tickAvailClock(){
+    var el=document.getElementById("availClock");
+    if(!el){ return; }
+    try{
+      var tf=new Intl.DateTimeFormat(availLocale(),{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Lisbon"});
+      el.textContent=tf.format(new Date());
+      var sun=document.getElementById("availSun");
+      if(sun){
+        var ss=sunsetUTC(new Date(),37.633115,-7.664629);
+        sun.textContent=ss?("· "+t("avail.sunset")+" "+tf.format(ss)):"";
+      }
+    }catch(e){ el.textContent=""; }
+  }
+  function startAvailClock(){
+    tickAvailClock();
+    if(!availClockTimer){ availClockTimer=setInterval(tickAvailClock,30000); }
+  }
+  /* nights summary in the enquiry form */
+  function updateNights(){
+    var note=document.getElementById("nightsNote"), ci=document.getElementById("checkin"), co=document.getElementById("checkout");
+    if(!note||!ci||!co||!ci.value||!co.value){ if(note){ note.hidden=true; } return; }
+    var a=new Date(ci.value+"T12:00:00"), b=new Date(co.value+"T12:00:00");
+    if(isNaN(a)||isNaN(b)||b<=a){ note.hidden=true; return; }
+    var nights=Math.round((b-a)/864e5);
+    try{
+      var f=new Intl.DateTimeFormat(availLocale(),{day:"numeric",month:"short"});
+      note.textContent=nights+" "+(nights===1?t("form.night"):t("form.nights"))+" · "+f.format(a)+" → "+f.format(b);
+      note.hidden=false;
+    }catch(e){ note.hidden=true; }
+  }
+
+  /* ---------- LEGAL PAGES ---------- */
+  var LEGAL_FALLBACK={
+    impressum:{heading:{pt:"Aviso Legal",en:"Legal Notice"},intro:{pt:"A entidade abaixo é a operadora e responsável pelo conteúdo deste sítio.",en:"The entity below operates and is responsible for this website's content."},
+      operatorName:{pt:"Quinta do Vau — Alojamento Local",en:"Quinta do Vau — Local Lodging"},addressLine:{pt:"Quinta do Vau, Além Rio",en:"Quinta do Vau, Além Rio"},postalCity:{pt:"7750-301 Mértola, Beja",en:"7750-301 Mértola, Beja"},country:{pt:"Portugal",en:"Portugal"},
+      phone:"+351 965 645 540",email:"quintadovau2014@hotmail.com",tourismRegNo:{pt:"Registo RNET n.º 5031/RNET",en:"RNET register no. 5031/RNET"}},
+    privacy:{heading:{pt:"Política de Privacidade",en:"Privacy Policy"},intro:{pt:"Este sítio foi construído para respeitar a sua privacidade: sem rastreio e sem cookies publicitários.",en:"This website is built to respect your privacy: no tracking and no advertising cookies."}}
+  };
+  var legalCache=null, currentLegal=null;
+  function getLegal(){
+    if(legalCache){ return Promise.resolve(legalCache); }
+    if(IS_FILE){ legalCache=OFF.legal||LEGAL_FALLBACK; return Promise.resolve(legalCache); }
+    return fetch("data/legal.json",{cache:"no-store"}).then(function(r){ if(!r.ok){ throw new Error(r.status); } return r.json(); })
+      .then(function(d){ legalCache=d; return d; }).catch(function(){ legalCache=(OFF.legal||LEGAL_FALLBACK); return legalCache; });
+  }
+  function fld(s){ s=String(s==null?"":s); return /^\s*\[TODO/i.test(s) ? '<span class="legal-todo">'+esc(s)+'</span>' : esc(s); }
+  function fldL(v){ return fld(L(v)); }
+  function telHref(p){ return "tel:"+String(p||"").replace(/\s+/g,""); }
+  function has(v){ return L(v) && !/^\s*$/.test(L(v)); }
+  function buildImpressum(im){
+    return '<span class="legal-eyebrow">Quinta do Vau</span>'+
+      '<h2 id="legalTitle">'+esc(L(im.heading)||"Aviso Legal")+'</h2>'+
+      '<p class="lead">'+fldL(im.intro)+'</p>'+
+      '<div class="legal-block">'+
+        '<span class="legal-row"><b>'+fldL(im.operatorName)+'</b></span>'+
+        (has(im.legalEntity)?'<span class="legal-row">'+fldL(im.legalEntity)+'</span>':'')+
+        (has(im.representedBy)?'<span class="legal-row">'+t("legal.representedBy")+' '+fldL(im.representedBy)+'</span>':'')+
+        '<span class="legal-row">'+fldL(im.addressLine)+'</span>'+
+        '<span class="legal-row">'+fldL(im.postalCity)+'</span>'+
+        '<span class="legal-row">'+fldL(im.country)+'</span>'+
+      '</div>'+
+      '<h3>'+esc(t("legal.contact"))+'</h3>'+
+      '<p>'+esc(t("legal.phone"))+': <a href="'+telHref(im.phone)+'">'+esc(im.phone)+'</a><br>'+
+        esc(t("legal.email"))+': <a href="mailto:'+esc(im.email)+'">'+esc(im.email)+'</a></p>'+
+      '<h3>'+esc(t("legal.tax"))+'</h3>'+
+      '<p>'+esc(t("legal.vat"))+': '+fldL(im.vatId)+
+        (has(im.registerInfo)?'<br>'+esc(t("legal.register"))+': '+fldL(im.registerInfo):'')+
+        '<br>'+esc(t("legal.tourismReg"))+': '+fldL(im.tourismRegNo)+'</p>'+
+      '<h3>'+esc(t("legal.responsible"))+'</h3>'+
+      '<p>'+fldL(im.responsibleForContent)+'</p>'+
+      '<p>'+esc(t("legal.responsibleNote"))+'</p>'+
+      (has(im.disputeResolution)?'<h3>'+esc(t("legal.dispute"))+'</h3><p>'+fldL(im.disputeResolution)+'</p>':'')+
+      '<h3>'+esc(t("legal.liability"))+'</h3><p>'+fldL(im.disclaimer)+'</p>';
+  }
+  function buildPrivacy(pv){
+    var order=[["controllerLabel","controllerText"],["formLabel","formText"],["processorLabel","processorText"],
+      ["hostingLabel","hostingText"],["transferLabel","transferText"],["fontsLabel","fontsText"],["mapLabel","mapText"],
+      ["cookiesLabel","cookiesText"],["securityLabel","securityText"],["rightsLabel","rightsText"],
+      ["retentionLabel","retentionText"],["contactLabel","contactText"]];
+    var html='<span class="legal-eyebrow">Quinta do Vau</span>'+
+      '<h2 id="legalTitle">'+esc(L(pv.heading)||"Política de Privacidade")+'</h2>'+
+      '<p class="lead">'+fldL(pv.intro)+'</p>';
+    order.forEach(function(p){ if(has(pv[p[0]])||has(pv[p[1]])){ html+='<h3>'+esc(L(pv[p[0]])||"")+'</h3><p>'+fldL(pv[p[1]])+'</p>'; } });
+    return html;
+  }
+  var legalOverlay=document.getElementById("legalOverlay");
+  function renderLegalBody(){
+    var data=(legalCache&&legalCache[currentLegal])||LEGAL_FALLBACK[currentLegal];
+    var body=document.getElementById("legalBody");
+    body.innerHTML=currentLegal==="impressum"?buildImpressum(data):buildPrivacy(data);
+    body.scrollTop=0;
+  }
+  function openLegal(which){
+    if(which!=="impressum"&&which!=="privacy"){ return; }
+    currentLegal=which;
+    getLegal().then(function(){
+      renderLegalBody();
+      legalOverlay.classList.add("open"); legalOverlay.setAttribute("aria-hidden","false");
+      document.body.classList.add("legal-open");
+      if(location.hash!=="#"+which){ try{ history.replaceState(null,"","#"+which); }catch(e){ location.hash=which; } }
+      var x=document.getElementById("legalClose2"); if(x){ x.focus(); }
+    });
+  }
+  function closeLegal(){
+    if(!legalOverlay.classList.contains("open")){ return; }
+    legalOverlay.classList.remove("open"); legalOverlay.setAttribute("aria-hidden","true");
+    document.body.classList.remove("legal-open");
+    if(location.hash==="#impressum"||location.hash==="#privacy"){ try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){ location.hash=""; } }
+  }
+
+  /* ---------- RENDER ALL / LANGUAGE SWITCH ---------- */
+  function renderAll(){
+    document.documentElement.setAttribute("lang", activeLang);
+    document.querySelectorAll(".lang-btn").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-lang")===activeLang?"true":"false"); });
+    applyUI();
+    if(DATA.content){ applyContent(DATA.content); }
+    renderRooms(DATA.rooms||FALLBACK.rooms);
+    renderFacilities(DATA.facilities||FALLBACK.facilities);
+    renderFaq((DATA.content&&DATA.content.faq&&DATA.content.faq.length)?DATA.content.faq:FAQ_FALLBACK);
+    renderTicker();
+    renderAvailability();
+    updateNights();
+    if(legalOverlay&&legalOverlay.classList.contains("open")&&currentLegal){ renderLegalBody(); }
+    var fy=document.getElementById("footerCopy");
+    if(fy){ fy.textContent="© "+new Date().getFullYear()+" Quinta do Vau · Mértola"; }
+    document.title = activeLang==="en"
+      ? "Quinta do Vau · A guesthouse with the finest view over Mértola, Alentejo"
+      : "Quinta do Vau · Alojamento com vista sobre Mértola, Alentejo";
+  }
+  function setLang(lang){
+    if(LANGS.indexOf(lang)===-1){ lang=PRIMARY; }
+    activeLang=lang;
+    try{ localStorage.setItem(STORAGE_KEY,lang); }catch(e){}
+    renderAll();
+  }
+
+  /* ---------- ONE-TIME WIRING ---------- */
+  document.querySelectorAll(".lang-btn").forEach(function(b){ b.addEventListener("click",function(){ setLang(b.getAttribute("data-lang")); }); });
+
+  var nav=document.getElementById("nav"), scrollBar=document.getElementById("scrollProgress");
+  function onScroll(){
+    nav.classList.toggle("scrolled", window.scrollY>40);
+    if(scrollBar){
+      var max=document.documentElement.scrollHeight-window.innerHeight;
+      scrollBar.style.width=(max>0?(window.scrollY/max*100):0)+"%";
+    }
+  }
+  onScroll(); window.addEventListener("scroll",onScroll,{passive:true});
+
+  var toggle=document.getElementById("navToggle"), mobile=document.getElementById("navMobile");
+  toggle.addEventListener("click",function(){
+    var open=document.body.classList.toggle("menu-open");
+    toggle.setAttribute("aria-expanded",open?"true":"false");
+    toggle.setAttribute("aria-label",open?"Fechar menu":"Abrir menu");
+  });
+  mobile.querySelectorAll("a").forEach(function(a){ a.addEventListener("click",function(){ document.body.classList.remove("menu-open"); toggle.setAttribute("aria-expanded","false"); }); });
+
+  /* active-link highlight */
+  var sectionIds=["story","rooms","breakfast","explore","gallery","location"];
+  var navlinks={}; document.querySelectorAll('.nav-links a').forEach(function(a){ var h=a.getAttribute("href"); if(h){ navlinks[h.replace("#","")]=a; } });
+  var spy=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ var id=en.target.id;
+      Object.keys(navlinks).forEach(function(k){ navlinks[k].classList.toggle("active", k===id); }); } });
+  },{rootMargin:"-45% 0px -50% 0px"});
+  sectionIds.forEach(function(id){ var s=document.getElementById(id); if(s){ spy.observe(s); } });
+
+  /* hero parallax */
+  var heroBg=document.getElementById("heroBg");
+  var canParallax=!reduce && window.matchMedia("(min-width:760px)").matches;
+  if(canParallax && heroBg){
+    var ticking=false;
+    window.addEventListener("scroll",function(){
+      if(!ticking){ requestAnimationFrame(function(){ var y=window.scrollY;
+        if(y<window.innerHeight){ heroBg.style.transform="translate3d(0,"+(y*0.26)+"px,0)"; } ticking=false; }); ticking=true; }
+    },{passive:true});
+  }
+
+  /* showcase (pool) parallax — same treatment, gentle counter-drift */
+  (function(){
+    var sec=document.getElementById("pool");
+    var img=sec?sec.querySelector(".showcase__bg img"):null;
+    if(!canParallax||!sec||!img){ return; }
+    var busy=false;
+    function upd(){
+      var r=sec.getBoundingClientRect(), vh=window.innerHeight;
+      if(r.bottom>0 && r.top<vh){
+        var mid=r.top+r.height/2-vh/2;
+        img.style.transform="translate3d(0,"+(mid*-0.09).toFixed(1)+"px,0)";
+      }
+      busy=false;
+    }
+    window.addEventListener("scroll",function(){ if(!busy){ busy=true; requestAnimationFrame(upd); } },{passive:true});
+    upd();
+  })();
+
+  /* stat counters — numbers count up when the strip enters the viewport */
+  (function(){
+    var stats=document.querySelector(".stats");
+    if(!stats||reduce||!("IntersectionObserver" in window)){ return; }
+    var fired=false;
+    new IntersectionObserver(function(es,ob){
+      es.forEach(function(en){
+        if(!en.isIntersecting||fired){ return; }
+        fired=true; ob.disconnect();
+        stats.querySelectorAll(".stat b").forEach(function(b){
+          var m=/^([\d\s.,]*\d)(.*)$/.exec(b.textContent.trim());
+          if(!m){ return; }
+          var raw=m[1], suffix=m[2]||"";
+          var dec=/[.,]\d/.test(raw)?1:0;
+          var target=parseFloat(raw.replace(/\s/g,"").replace(",","."));
+          if(isNaN(target)){ return; }
+          var comma=raw.indexOf(",")!==-1, t0=performance.now(), dur=1500;
+          function tick(now){
+            var p=Math.min(1,(now-t0)/dur); p=1-Math.pow(1-p,3);
+            var v=(target*p).toFixed(dec);
+            if(comma){ v=v.replace(".",","); }
+            b.textContent=v+suffix;
+            if(p<1){ requestAnimationFrame(tick); }
+          }
+          requestAnimationFrame(tick);
+        });
+      });
+    },{threshold:.4}).observe(stats);
+  })();
+
+  /* click-to-load OSM map */
+  var mapShow=document.getElementById("mapShow");
+  if(mapShow){
+    mapShow.addEventListener("click",function(){
+      var box=document.getElementById("locMap"), consent=document.getElementById("mapConsent");
+      var ifr=document.createElement("iframe");
+      ifr.title=activeLang==="en"?"Map of Quinta do Vau in Mértola":"Mapa da Quinta do Vau em Mértola";
+      ifr.loading="lazy"; ifr.setAttribute("referrerpolicy","no-referrer");
+      ifr.src="https://www.openstreetmap.org/export/embed.html?bbox=-7.6846%2C37.6231%2C-7.6446%2C37.6431&layer=mapnik&marker=37.633115%2C-7.664629";
+      box.appendChild(ifr);
+      if(consent){ consent.style.display="none"; }
+    });
+  }
+
+  /* ---------- GALLERY LIGHTBOX ---------- */
+  (function(){
+    var lb=document.getElementById("lightbox"); if(!lb){ return; }
+    var lbImg=document.getElementById("lbImg"), lbCap=document.getElementById("lbCap");
+    var cells=[].slice.call(document.querySelectorAll("#gallery .gcell"));
+    if(!cells.length){ return; }
+    var items=cells.map(function(c){ var img=c.querySelector("img"); return {src:img?img.getAttribute("src"):"", alt:img?(img.getAttribute("alt")||""):""}; });
+    var idx=0;
+    var zoomSvg='<span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>';
+    cells.forEach(function(c,i){
+      c.setAttribute("role","button"); c.setAttribute("tabindex","0"); c.setAttribute("aria-label","Ampliar imagem "+(i+1));
+      c.insertAdjacentHTML("beforeend", zoomSvg);
+      c.addEventListener("click",function(){ open(i); });
+      c.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); open(i); } });
+    });
+    var lbCount=document.getElementById("lbCount");
+    function show(){ var it=items[idx]; lbImg.setAttribute("src",it.src); lbImg.setAttribute("alt",it.alt); lbCap.textContent=it.alt;
+      if(lbCount){ lbCount.textContent=(idx+1)+" / "+items.length; } }
+    function open(i){ idx=i; show(); lb.classList.add("open"); lb.setAttribute("aria-hidden","false"); document.body.classList.add("legal-open"); var x=document.getElementById("lbClose"); if(x){ x.focus(); } }
+    function close(){ lb.classList.remove("open"); lb.setAttribute("aria-hidden","true"); document.body.classList.remove("legal-open"); }
+    function nav(d){ idx=(idx+d+items.length)%items.length; show(); }
+    document.getElementById("lbClose").addEventListener("click",close);
+    document.getElementById("lbPrev").addEventListener("click",function(e){ e.stopPropagation(); nav(-1); });
+    document.getElementById("lbNext").addEventListener("click",function(e){ e.stopPropagation(); nav(1); });
+    lb.addEventListener("click",function(e){ if(e.target===lb || e.target.tagName==="FIGURE" || e.target.tagName==="FIGCAPTION"){ close(); } });
+    document.addEventListener("keydown",function(e){ if(!lb.classList.contains("open")){ return; }
+      if(e.key==="Escape"){ close(); } else if(e.key==="ArrowLeft"){ nav(-1); } else if(e.key==="ArrowRight"){ nav(1); } });
+  })();
+
+  /* ---------- FLOATING BOOK BUTTON (deterministic: scroll past hero, hide inside booking) ---------- */
+  (function(){
+    var fab=document.getElementById("fabBook"); if(!fab){ return; }
+    var bookSec=document.getElementById("book"), inBook=false, ticking=false;
+    function upd(){ var past=window.scrollY > window.innerHeight*0.7; fab.classList.toggle("show", past && !inBook); }
+    if(bookSec && "IntersectionObserver" in window){ new IntersectionObserver(function(es){ es.forEach(function(en){ inBook=en.isIntersecting; upd(); }); },{threshold:0.04, rootMargin:"-10% 0px -10% 0px"}).observe(bookSec); }
+    window.addEventListener("scroll",function(){ if(!ticking){ requestAnimationFrame(function(){ upd(); ticking=false; }); ticking=true; } },{passive:true});
+    upd();
+  })();
+
+  /* ---------- BOOKING FORM (validation + anti-abuse + Web3Forms) ---------- */
+  var form=document.getElementById("bookForm"), success=document.getElementById("formSuccess");
+  var checkin=document.getElementById("checkin"), checkout=document.getElementById("checkout");
+  var formStartTs=Date.now();
+  function pad(n){ return (n<10?"0":"")+n; }
+  function isod(d){ return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()); }
+  if(checkin&&checkout){
+    var today=new Date(), tom=new Date(); tom.setDate(today.getDate()+1);
+    checkin.min=isod(today); checkout.min=isod(tom);
+    checkin.addEventListener("change",function(){
+      var ci=new Date(checkin.value);
+      if(!isNaN(ci)){ var nx=new Date(ci); nx.setDate(ci.getDate()+1); checkout.min=isod(nx);
+        if(checkout.value && new Date(checkout.value)<=ci){ checkout.value=isod(nx); } }
+      updateNights();
+    });
+    checkout.addEventListener("change",updateNights);
+  }
+  if(form){
+    form.addEventListener("focusin",function(){ if(!formStartTs){ formStartTs=Date.now(); } });
+    form.addEventListener("submit",function(e){
+      e.preventDefault();
+      if(formStartTs && (Date.now()-formStartTs)<3000){ return; }
+      try{ var last=parseInt(localStorage.getItem("quintadovau_enquiry_ts")||"0",10); if(last && (Date.now()-last)<60000){ return; } }catch(e){}
+      var ok=true;
+      ["name","email","checkin","checkout"].forEach(function(id){
+        var f=document.getElementById(id); if(!f){ return; }
+        if(!f.value || (f.type==="email" && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.value))){ f.style.borderColor="#c0392b"; ok=false; }
+        else { f.style.borderColor=""; }
+      });
+      var consent=document.getElementById("consent");
+      if(consent && !consent.checked){ consent.parentNode.style.color="#c0392b"; ok=false; } else if(consent){ consent.parentNode.style.color=""; }
+      if(!ok){ return; }
+      var btn=form.querySelector("button[type=submit]"), key=document.getElementById("web3key");
+      var hasKey=key && key.value && key.value.indexOf("YOUR_WEB3FORMS")===-1;
+      function showSuccess(){
+        try{ localStorage.setItem("quintadovau_enquiry_ts",String(Date.now())); }catch(e){}
+        form.style.display="none"; success.classList.add("show"); success.scrollIntoView({behavior:"smooth",block:"center"});
+      }
+      if(!hasKey){ if(window.console){ console.warn("[Quinta do Vau] Web3Forms access key not set — enquiry NOT sent. Paste your key into #web3key (see TEAM-PLAYBOOK.md)."); } showSuccess(); return; }
+      if(btn){ btn.disabled=true; btn.textContent=t("form.sending"); }
+      var data=new FormData(form);
+      fetch("https://api.web3forms.com/submit",{method:"POST",body:data,headers:{"Accept":"application/json"}})
+        .then(function(r){ return r.json(); })
+        .then(function(json){ if(json&&json.success){ showSuccess(); } else { throw new Error(json&&json.message?json.message:"submit failed"); } })
+        .catch(function(){ form.submit(); });
+    });
+  }
+
+  /* legal links + close + hash + keyboard */
+  document.querySelectorAll("[data-legal]").forEach(function(a){ a.addEventListener("click",function(e){ e.preventDefault(); openLegal(a.getAttribute("data-legal")); }); });
+  var lc1=document.getElementById("legalClose1"), lc2=document.getElementById("legalClose2");
+  if(lc1){ lc1.addEventListener("click",closeLegal); }
+  if(lc2){ lc2.addEventListener("click",closeLegal); }
+  legalOverlay.addEventListener("click",function(e){ if(e.target===legalOverlay){ closeLegal(); } });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape"||e.keyCode===27){ closeLegal(); } });
+  function legalFromHash(){ var h=(location.hash||"").replace("#",""); if(h==="impressum"||h==="privacy"){ openLegal(h); } }
+  window.addEventListener("hashchange",legalFromHash);
+
+  /* ---------- BOOT ---------- */
+  Promise.all([
+    loadFile("data/content.json"),
+    loadSection("data/rooms.json","rooms"),
+    loadSection("data/facilities.json","facilities")
+  ]).then(function(res){
+    DATA.content=res[0]; DATA.rooms=res[1]; DATA.facilities=res[2];
+    renderAll(); firstRender=false; legalFromHash();
+  }).catch(function(){
+    DATA.rooms=FALLBACK.rooms; DATA.facilities=FALLBACK.facilities;
+    renderAll(); firstRender=false; legalFromHash();
+  });
+
+})();
+</script>
+</body>
+</html>

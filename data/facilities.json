@@ -1,0 +1,68 @@
+{
+  "facilities": [
+    {
+      "icon": "pool",
+      "title": { "pt": "Piscina exterior", "en": "Outdoor pool" },
+      "desc": {
+        "pt": "Piscina ao ar livre debruçada sobre o vale, para nadar e descansar com Mértola e o castelo em frente.",
+        "en": "An open-air pool set above the valley, to swim and unwind with Mértola and its castle in view."
+      }
+    },
+    {
+      "icon": "view",
+      "title": { "pt": "Vista sobre Mértola", "en": "View over Mértola" },
+      "desc": {
+        "pt": "A melhor vista panorâmica sobre a vila histórica, o castelo e o rio Guadiana — a razão de ser da casa.",
+        "en": "The finest panoramic view over the historic town, the castle and the Guadiana river — the very reason the house exists."
+      }
+    },
+    {
+      "icon": "wifi",
+      "title": { "pt": "Wi-Fi gratuito", "en": "Free Wi-Fi" },
+      "desc": {
+        "pt": "Internet sem fios gratuita em toda a propriedade.",
+        "en": "Complimentary wireless internet throughout the property."
+      }
+    },
+    {
+      "icon": "ac",
+      "title": { "pt": "Ar condicionado", "en": "Air conditioning" },
+      "desc": {
+        "pt": "Todos os quartos com ar condicionado, para o calor do verão e as noites frescas do Alentejo.",
+        "en": "Every room is air conditioned, for the summer heat and the cool Alentejo nights."
+      }
+    },
+    {
+      "icon": "fireplace",
+      "title": { "pt": "Sala comum com lareira", "en": "Lounge with fireplace" },
+      "desc": {
+        "pt": "Uma sala de estar partilhada, com lareira acesa nos meses mais frios.",
+        "en": "A shared lounge, with the fire lit through the colder months."
+      }
+    },
+    {
+      "icon": "parking",
+      "title": { "pt": "Estacionamento gratuito", "en": "Free parking" },
+      "desc": {
+        "pt": "Estacionamento privado e gratuito junto à casa.",
+        "en": "Free private parking right by the house."
+      }
+    },
+    {
+      "icon": "breakfast",
+      "title": { "pt": "Pequeno-almoço com vista", "en": "Breakfast with a view" },
+      "desc": {
+        "pt": "Fruta fresca, pão, queijo, presunto, ovos e sumo, servidos à mesa — com o castelo em fundo.",
+        "en": "Fresh fruit, bread, cheese, ham, eggs and juice, served at the table — with the castle behind."
+      }
+    },
+    {
+      "icon": "bath",
+      "title": { "pt": "Casa de banho privativa", "en": "Private bathroom" },
+      "desc": {
+        "pt": "Casa de banho privativa e moderna em todos os quartos.",
+        "en": "A modern, private bathroom in every room."
+      }
+    }
+  ]
+}

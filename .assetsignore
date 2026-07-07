@@ -1,0 +1,32 @@
+# Cloudflare Workers does NOT auto-skip these the way Pages did — without this file the
+# whole .git folder + tooling/internal files get published publicly. Keep them off the deploy.
+# NEVER list _headers or _redirects here: Cloudflare consumes them to apply the security
+# headers/redirects — listing them would silently disable your CSP/HSTS.
+**/.git
+**/.gitignore
+**/node_modules
+**/.DS_Store
+Thumbs.db
+desktop.ini
+.vscode
+.idea
+.wrangler
+wrangler.jsonc
+wrangler.toml
+.assetsignore
+.dev.vars
+package.json
+package-lock.json
+_research
+_local
+fonts/*.sh
+fonts/*.ps1
+fonts/*.css
+fonts/README.md
+TEAM-PLAYBOOK.md
+CLIENT-WORKSHEET.html
+CLIENT-WORKSHEET.md
+LEGAL-AUDIT.md
+CHECKLIST-REPORT.md
+*.bak
+*.orig
